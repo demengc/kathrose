@@ -46,7 +46,8 @@ export function RoomCard({ room }: RoomCardProps) {
                 <Fragment key={spec.key}>
                   <dt>{label}</dt>
                   <dd>
-                    {t(`${specBase}.value`)} <Placeholder kind={spec.kind}>{note || undefined}</Placeholder>
+                    {t(`${specBase}.value`)}{' '}
+                    <Placeholder kind={spec.kind}>{note || undefined}</Placeholder>
                   </dd>
                 </Fragment>
               )

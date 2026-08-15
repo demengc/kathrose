@@ -25,7 +25,10 @@ const largeModules = import.meta.glob<string>('../assets/images/*.jpg', {
 })
 
 function keyOf(path: string): string {
-  return path.split('/').pop()!.replace(/\.jpg$/, '')
+  return path
+    .split('/')
+    .pop()!
+    .replace(/\.jpg$/, '')
 }
 
 function indexBy(modules: Record<string, string>): Record<string, string> {

@@ -1,7 +1,14 @@
 import { useTranslation } from 'react-i18next'
 import { Placeholder } from '../ui/Placeholder'
 
-const ITEM_KEYS = ['host', 'quietHours', 'visitors', 'parentComm', 'emergencies', 'houseRules'] as const
+const ITEM_KEYS = [
+  'host',
+  'quietHours',
+  'visitors',
+  'parentComm',
+  'emergencies',
+  'houseRules',
+] as const
 
 export function Support() {
   const { t } = useTranslation()

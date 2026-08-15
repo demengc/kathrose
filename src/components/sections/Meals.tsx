@@ -2,7 +2,14 @@ import { useTranslation } from 'react-i18next'
 import { Picture } from '../ui/Picture'
 import { Placeholder } from '../ui/Placeholder'
 
-const DATALIST_KEYS = ['perDay', 'weekday', 'weekend', 'cuisine', 'dietary', 'kitchenAccess'] as const
+const DATALIST_KEYS = [
+  'perDay',
+  'weekday',
+  'weekend',
+  'cuisine',
+  'dietary',
+  'kitchenAccess',
+] as const
 
 export function Meals() {
   const { t } = useTranslation()
@@ -11,7 +18,12 @@ export function Meals() {
     <section id="meals" className="section section--meals wrap">
       <div className="split split--top">
         <div className="photo-stack">
-          <Picture file="kitchen.jpg" alt={t('meals.imageAlts.kitchen')} className="h-340" sizes="50vw" />
+          <Picture
+            file="kitchen.jpg"
+            alt={t('meals.imageAlts.kitchen')}
+            className="h-340"
+            sizes="50vw"
+          />
           <div className="photo-pair">
             <Picture
               file="dining-room.jpg"

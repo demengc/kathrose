@@ -19,7 +19,10 @@ export function useLightbox(slides: LightboxSlide[]) {
   const isOpen = index !== -1
 
   const show = useCallback(
-    (i: number) => setIndex((current) => (current === -1 ? current : ((i % slides.length) + slides.length) % slides.length)),
+    (i: number) =>
+      setIndex((current) =>
+        current === -1 ? current : ((i % slides.length) + slides.length) % slides.length,
+      ),
     [slides.length],
   )
 
@@ -32,7 +35,10 @@ export function useLightbox(slides: LightboxSlide[]) {
   )
 
   const close = useCallback(() => setIndex(-1), [])
-  const next = useCallback(() => setIndex((current) => (current + 1) % slides.length), [slides.length])
+  const next = useCallback(
+    () => setIndex((current) => (current + 1) % slides.length),
+    [slides.length],
+  )
   const prev = useCallback(
     () => setIndex((current) => (current - 1 + slides.length) % slides.length),
     [slides.length],

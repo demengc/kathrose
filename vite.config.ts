@@ -35,14 +35,24 @@ function headMeta(): Plugin {
 
   return {
     name: 'kathrose-head-meta',
-    transformIndexHtml(html, ctx) {
-      const locale = ctx.path.includes('/zh/') ? 'zh' : 'en'
-      const meta = loadMeta(locale)
-      let out = html
-      for (const [key, marker] of Object.entries(markers) as [keyof LocaleMeta, string][]) {
-        out = out.replaceAll(`<!--${marker}-->`, meta[key])
-      }
-      return out
+    transformIndexHtml: {
+      // Runs after Vite's built-in HTML asset-URL scan, which treats every
+      // <link href> as a file reference to resolve — our canonical/hreflang
+      // links use root-relative hrefs ("/", "/zh/") that resolve to real
+      // directories on disk and crash that scan (EISDIR). Those links are
+      // authored as data-href in the source HTML so the scan skips them,
+      // and this post-order pass converts data-href back to href.
+      order: 'post',
+      handler(html, ctx) {
+        const locale = ctx.path.includes('/zh/') ? 'zh' : 'en'
+        const meta = loadMeta(locale)
+        let out = html
+        for (const [key, marker] of Object.entries(markers) as [keyof LocaleMeta, string][]) {
+          out = out.replaceAll(`<!--${marker}-->`, meta[key])
+        }
+        out = out.replace(/\sdata-href=/g, ' href=')
+        return out
+      },
     },
   }
 }

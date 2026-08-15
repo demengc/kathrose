@@ -22,9 +22,9 @@ export function useInquiryForm(formRef: RefObject<HTMLFormElement | null>) {
 
       const data = new FormData(form)
       const lines: string[] = []
-      const fields = form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>(
-        '[name]',
-      )
+      const fields = form.querySelectorAll<
+        HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+      >('[name]')
       fields.forEach((field) => {
         if (field instanceof HTMLInputElement && field.type === 'radio' && !field.checked) return
         const value = String(data.get(field.name) ?? '').trim()

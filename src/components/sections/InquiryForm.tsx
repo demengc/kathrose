@@ -17,7 +17,9 @@ export function InquiryForm({ locale }: InquiryFormProps) {
   const { sent, smsHref, onSubmit, reset, sentRef } = useInquiryForm(formRef)
 
   const replyLanguages: { value: 'English' | '中文' }[] =
-    locale === 'en' ? [{ value: 'English' }, { value: '中文' }] : [{ value: '中文' }, { value: 'English' }]
+    locale === 'en'
+      ? [{ value: 'English' }, { value: '中文' }]
+      : [{ value: '中文' }, { value: 'English' }]
 
   return (
     <div className="form-shell">
@@ -87,7 +89,8 @@ export function InquiryForm({ locale }: InquiryFormProps) {
           {t('contact.form.submit')}
         </button>
         <p className="form-privacy">
-          {t('contact.form.privacyBody')} <Placeholder>{t('placeholder.privacyStatement')}</Placeholder>
+          {t('contact.form.privacyBody')}{' '}
+          <Placeholder>{t('placeholder.privacyStatement')}</Placeholder>
         </p>
       </form>
 
@@ -95,8 +98,10 @@ export function InquiryForm({ locale }: InquiryFormProps) {
         <div className="form-sent">
           <h3>{t('contact.sent.heading')}</h3>
           <p>
-            {t('contact.sent.bodyBeforePhone')} <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
-            {t('contact.sent.bodyAfterPhone')} <Placeholder>{t('placeholder.responseTime')}</Placeholder>
+            {t('contact.sent.bodyBeforePhone')}{' '}
+            <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
+            {t('contact.sent.bodyAfterPhone')}{' '}
+            <Placeholder>{t('placeholder.responseTime')}</Placeholder>
             {t('contact.sent.bodyAfterResponseTime')}
           </p>
           <div className="btn-row">
