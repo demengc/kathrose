@@ -21,26 +21,25 @@ export function Meals() {
           <Picture
             file="kitchen.jpg"
             alt={t('meals.imageAlts.kitchen')}
-            className="h-340"
+            className="ph-340"
             sizes="50vw"
           />
           <div className="photo-pair">
             <Picture
               file="dining-room.jpg"
               alt={t('meals.imageAlts.diningRoom')}
-              className="h-190"
+              className="ph-190"
               sizes="25vw"
             />
             <Picture
               file="back-patio.jpg"
               alt={t('meals.imageAlts.backPatio')}
-              className="h-190"
+              className="ph-190"
               sizes="25vw"
             />
           </div>
         </div>
         <div className="measure">
-          <p className="eyebrow">{t('meals.eyebrow')}</p>
           <h2 className="h2">{t('meals.h2')}</h2>
           <p className="body" style={{ marginBottom: 28 }}>
             {t('meals.body')}

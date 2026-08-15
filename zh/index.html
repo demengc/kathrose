@@ -5,32 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><!--META_TITLE--></title>
 <meta name="description" content="<!--META_DESCRIPTION-->">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
-<!-- TODO 上线前：域名确定后改为绝对网址。 -->
-<link rel="canonical" data-href="/zh/">
-<link rel="alternate" hreflang="en" data-href="/">
-<link rel="alternate" hreflang="zh-Hans" data-href="/zh/">
-<link rel="alternate" hreflang="x-default" data-href="/">
+<!-- 绝对网址：构建时设置 SITE_ORIGIN（例如 SITE_ORIGIN=https://example.ca pnpm build），
+     下方所有 %ORIGIN% 会被替换。未设置时仍为根相对路径，分享卡片将没有图片。 -->
+<link rel="canonical" data-href="%ORIGIN%/zh/">
+<link rel="alternate" hreflang="en" data-href="%ORIGIN%/">
+<link rel="alternate" hreflang="zh-Hans" data-href="%ORIGIN%/zh/">
+<link rel="alternate" hreflang="x-default" data-href="%ORIGIN%/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_CA">
 <meta property="og:title" content="<!--OG_TITLE-->">
 <meta property="og:description" content="<!--OG_DESCRIPTION-->">
-<meta property="og:image" content="/og/front.jpg">
+<meta property="og:image" content="%ORIGIN%/og/front.jpg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500&family=Libre+Franklin:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
-  "name": "Kathrose House",
+  "name": "25 Kathrose Drive",
   "description": "<!--JSONLD_DESCRIPTION-->",
   "telephone": "+1-437-533-8888",
-  "image": "/og/front.jpg",
+  "image": "%ORIGIN%/og/front.jpg",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "25 Kathrose Drive",

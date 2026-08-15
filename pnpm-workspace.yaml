@@ -1,0 +1,7 @@
+# pnpm 11 reads settings from here rather than the "pnpm" key in package.json.
+# pnpm blocks dependency build scripts by default; these two are the only ones
+# this project needs. esbuild (via Vite) and sharp (via vite-imagetools) both
+# resolve a platform binary at install time.
+onlyBuiltDependencies:
+  - esbuild
+  - sharp

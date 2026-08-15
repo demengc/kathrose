@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kathrose House">
+  <rect width="64" height="64" rx="8" fill="#23201c"/>
+  <path d="M20 15v34M20 33l17-18M27.5 26.5L41 49"
+        fill="none" stroke="#e8c9a8" stroke-width="5.5"
+        stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

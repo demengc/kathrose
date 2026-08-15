@@ -40,7 +40,7 @@ export const ROOMS: RoomContent[] = [
       { type: 'placeholder', key: 'occupancy' },
       { type: 'placeholder', key: 'bathroom' },
       { type: 'placeholder', key: 'monthly' },
-      { type: 'placeholder', key: 'note', kind: 'confirm' },
+      { type: 'placeholder', key: 'available' },
     ],
   },
   {

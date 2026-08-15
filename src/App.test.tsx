@@ -22,4 +22,14 @@ describe.each([['en'], ['zh']] as const)('App (%s)', (locale) => {
     const buttons = container.querySelectorAll('[data-gallery] > button')
     expect(buttons.length).toBe(13)
   })
+
+  // The README's "placeholders must not ship" rule, in a form CI can hold.
+  // Run with VITE_LAUNCH=1 once the operational content lands.
+  it.skipIf(import.meta.env.VITE_LAUNCH !== '1')('ships no unresolved placeholder markers', () => {
+    const { container } = render(<App locale={locale} />)
+    const markers = (container.textContent ?? '').match(
+      /\[(PLACEHOLDER|CONFIRM|PHOTOGRAPH)[^\]]*\]/g,
+    )
+    expect(markers ?? []).toEqual([])
+  })
 })

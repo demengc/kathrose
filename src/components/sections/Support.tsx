@@ -16,7 +16,6 @@ export function Support() {
   return (
     <section className="section section--support wrap" aria-labelledby="support-heading">
       <div style={{ maxWidth: 620, marginBottom: 40 }}>
-        <p className="eyebrow">{t('support.eyebrow')}</p>
         <h2 className="h2" id="support-heading" style={{ marginBottom: 0 }}>
           {t('support.heading')}
         </h2>

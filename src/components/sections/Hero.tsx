@@ -32,14 +32,16 @@ export function Hero() {
 
       <div className="strip">
         <div className="wrap">
-          <div className="strip-grid">
+          {/* Labels on a summary strip, not page sections — headings here would
+              put four entries in the heading list between the H1 and Overview. */}
+          <ul className="strip-grid" aria-label={t('hero.stripLabel')}>
             {STRIP_KEYS.map((key) => (
-              <div className="strip-item" key={key}>
-                <h2>{t(`hero.strip.${key}.title`)}</h2>
+              <li className="strip-item" key={key}>
+                <p className="strip-title">{t(`hero.strip.${key}.title`)}</p>
                 <p>{t(`hero.strip.${key}.body`)}</p>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </div>
     </section>

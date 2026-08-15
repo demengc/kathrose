@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Kathrose House — Student Residence, North York",
+    "title": "25 Kathrose Drive — Student Residence, North York",
     "description": "A supervised student residence at 25 Kathrose Drive, North York. Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
-    "ogTitle": "Kathrose House — Student Residence, North York",
+    "ogTitle": "25 Kathrose Drive — Student Residence, North York",
     "ogDescription": "Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
     "jsonLdDescription": "Supervised student residence with furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes."
   },
@@ -29,12 +29,13 @@
     "contactHours": "hours"
   },
   "hero": {
-    "imageAlt": "Dining area at Kathrose House with sliding doors opening to the garden",
+    "imageAlt": "Dining area at 25 Kathrose Drive with sliding doors opening to the garden",
     "eyebrow": "Student residence · North York, Ontario",
     "h1": "A comfortable student home in North York",
     "lede": "Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
     "ctaAvailability": "Check availability",
     "ctaExplore": "Explore the residence",
+    "stripLabel": "What the residence includes",
     "strip": {
       "furnished": { "title": "Furnished rooms", "body": "Bed, storage, and study setup provided." },
       "meals": { "title": "Prepared meals", "body": "Cooked on site and included in the monthly price." },
@@ -43,10 +44,9 @@
     }
   },
   "overview": {
-    "eyebrow": "01 — The residence",
     "h2": "A supervised home, not a dormitory or a room rental",
     "body": [
-      "Kathrose House is a detached family home on a quiet North York street. Students have their own furnished room and share the kitchen, dining room, living areas, and garden with a small group of other residents.",
+      "This is a detached family home on a quiet North York street. Students have their own furnished room and share the kitchen, dining room, living areas, and garden with a small group of other residents.",
       "A resident host lives in the house, prepares meals, keeps the shared spaces in order, and is available day to day. The house suits high-school students whose families want an adult present, and post-secondary students who want a settled, study-oriented place to live.",
       "Residents are expected to keep shared spaces tidy, respect study and quiet hours, and follow the house rules agreed at move-in."
     ],
@@ -68,7 +68,6 @@
     }
   },
   "rooms": {
-    "eyebrow": "02 — Rooms",
     "h2": "Rooms and monthly rates",
     "intro": "Room details below are provisional and awaiting confirmation. Availability is updated manually — call or text to confirm before planning a move-in.",
     "updatedLabel": "Availability last updated:",
@@ -108,7 +107,7 @@
           "occupancy": { "label": "Occupancy" },
           "bathroom": { "label": "Bathroom" },
           "monthly": { "label": "Monthly", "note": "price" },
-          "note": { "label": "Note", "note": "same room as B?" }
+          "available": { "label": "Available", "note": "date" }
         }
       },
       "d": {
@@ -118,7 +117,7 @@
         "specs": {
           "type": { "label": "Type", "value": "Room served by the renovated bathroom" },
           "occupancy": { "label": "Occupancy" },
-          "bathroom": { "label": "Bathroom", "value": "Shared or private —" },
+          "bathroom": { "label": "Bathroom", "value": "Shared or private" },
           "monthly": { "label": "Monthly", "note": "price" },
           "available": { "label": "Available", "note": "date" }
         }
@@ -126,7 +125,6 @@
     }
   },
   "meals": {
-    "eyebrow": "03 — Meals and daily life",
     "h2": "Meals are cooked in the house and eaten together",
     "body": "Students eat at the dining table rather than in their rooms, which keeps the house sociable and the routine predictable. The kitchen is open to residents for drinks, snacks, and their own cooking within agreed hours.",
     "imageAlts": {
@@ -144,7 +142,6 @@
     }
   },
   "support": {
-    "eyebrow": "04 — Support and house life",
     "heading": "What on-site support actually means",
     "items": {
       "host": { "title": "The resident host", "body": "Lives in the house, cooks, keeps shared spaces in order, and is the first point of contact for residents.", "note": "confirmed scope of the role" },
@@ -156,7 +153,6 @@
     }
   },
   "transport": {
-    "eyebrow": "05 — Transportation and location",
     "h2": "Transportation is available along select school routes",
     "body": "Residence transportation runs on confirmed routes only, with limited capacity. It is not a service to every school in the area. Confirm your school before you commit to a move-in date.",
     "addressLine1": "25 Kathrose Drive",
@@ -174,7 +170,7 @@
     }
   },
   "gallery": {
-    "eyebrow": "06 — Gallery",
+    "eyebrow": "Gallery",
     "h2": "The house as it is today",
     "intro": "Photographs of the actual property. Select any image to view it larger.",
     "lightboxLabel": "Property photographs",
@@ -198,7 +194,7 @@
   "faq": {
     "heading": "Questions families ask",
     "items": {
-      "who": { "question": "Who can live at Kathrose House?", "body": "High-school students, and college and university students.", "note": "minimum age and eligibility" },
+      "who": { "question": "Who can live at 25 Kathrose Drive?", "body": "High-school students, and college and university students.", "note": "minimum age and eligibility" },
       "roomsPrivate": { "question": "Are rooms private or shared?", "body": "Both arrangements exist in the house. See the Rooms section for each room's occupancy.", "note": "confirm per room" },
       "priceIncludes": { "question": "What does the monthly price include?", "body": "Room, meals, utilities, and Wi-Fi.", "note": "laundry, transportation, and any excluded items" },
       "schools": { "question": "Which schools receive transportation?", "body": "Select routes only, with limited capacity.", "note": "route list" },
@@ -213,7 +209,7 @@
     }
   },
   "contact": {
-    "eyebrow": "07 — Inquiry",
+    "eyebrow": "Inquiry",
     "h2": "Check availability or arrange a viewing",
     "body": "Rooms are confirmed by conversation, not by instant booking. Tell us a little about the student and we will reply with current availability, pricing, and a time to visit.",
     "phoneNote": "Call or text · English and 中文 ·",

@@ -1,0 +1,8 @@
+[tools]
+node = "24.19.0"
+pnpm = "11.21.0"
+
+[env]
+# Put locally-installed binaries on PATH so `vite`, `vitest`, `eslint`, etc. can
+# be run bare in this directory, not just through `pnpm <script>`.
+_.path = ["./node_modules/.bin"]

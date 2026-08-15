@@ -1,13 +1,22 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import App from './App'
 import { initI18n } from './i18n'
 import './styles/index.css'
 
 await initI18n('en')
 
-createRoot(document.getElementById('root')!).render(
+const container = document.getElementById('root')!
+const app = (
   <StrictMode>
     <App locale="en" />
-  </StrictMode>,
+  </StrictMode>
 )
+
+// The build prerenders this markup (scripts/prerender.js), so the usual path
+// is hydration; createRoot is the fallback for an unprerendered dev container.
+if (container.hasChildNodes()) {
+  hydrateRoot(container, app)
+} else {
+  createRoot(container).render(app)
+}

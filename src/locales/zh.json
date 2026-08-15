@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Kathrose House — 北约克学生寄宿住所",
+    "title": "25 Kathrose Drive — 北约克学生寄宿住所",
     "description": "位于北约克 25 Kathrose Drive 的学生寄宿住所。提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送。",
-    "ogTitle": "Kathrose House — 北约克学生寄宿住所",
+    "ogTitle": "25 Kathrose Drive — 北约克学生寄宿住所",
     "ogDescription": "提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送。",
     "jsonLdDescription": "提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送的学生寄宿住所。"
   },
@@ -19,22 +19,23 @@
     "mobileCall": "电话／短信"
   },
   "placeholder": {
-    "umbrellaBrand": "umbrella brand",
-    "umbrellaBrandDomain": "umbrella brand & domain",
-    "accommodationTerms": "accommodation terms",
-    "privacyPolicy": "privacy policy",
+    "umbrellaBrand": "品牌总称",
+    "umbrellaBrandDomain": "品牌总称与域名",
+    "accommodationTerms": "住宿条款",
+    "privacyPolicy": "隐私政策",
     "date": "日期",
     "privacyStatement": "隐私说明",
-    "responseTime": "回覆时间",
+    "responseTime": "回复时间",
     "contactHours": "联系时间"
   },
   "hero": {
-    "imageAlt": "Kathrose House 的餐厅区域，落地门通往花园",
+    "imageAlt": "25 Kathrose Drive 的餐厅区域，落地门通往花园",
     "eyebrow": "学生寄宿住所 · 安大略省北约克",
     "h1": "北约克舒适学生寄宿住所",
     "lede": "提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送。",
     "ctaAvailability": "咨询空房",
     "ctaExplore": "查看住所",
+    "stripLabel": "住所包含",
     "strip": {
       "furnished": { "title": "家具齐全", "body": "床铺、收纳与书桌均已配备。" },
       "meals": { "title": "日常餐食", "body": "住所内烹制，已包含在月费中。" },
@@ -43,10 +44,9 @@
     }
   },
   "overview": {
-    "eyebrow": "01 — 住所介绍",
     "h2": "有人照顾的家，而不是宿舍或单纯租房",
     "body": [
-      "Kathrose House 位于北约克一条安静的街道，是一栋独立住宅。学生拥有自己的独立房间，与其他几位住客共用厨房、餐厅、客厅与花园。",
+      "住所位于北约克一条安静的街道，是一栋独立住宅。学生拥有自己的独立房间，与其他几位住客共用厨房、餐厅、客厅与花园。",
       "住家照顾者与学生同住，负责准备三餐、维持公共区域整洁，日常随时可以联系。既适合家长希望有成年人照应的中学生，也适合希望安心学习、生活稳定的大专院校学生。",
       "住客需保持公共区域整洁，遵守学习与安静时段安排，并遵守入住时确认的住所守则。"
     ],
@@ -68,10 +68,9 @@
     }
   },
   "rooms": {
-    "eyebrow": "02 — 房间",
     "h2": "房间与月费",
     "intro": "以下房间资料为暂定内容，仍待确认。空房情况为人工更新，安排入住前请先来电或短信确认。",
-    "updatedLabel": "Availability last updated:",
+    "updatedLabel": "空房信息最后更新：",
     "note": "除房间另有注明外，各房月费均含餐食、水电与网络。押金、最短入住期与付款方式于入住前以书面确认。",
     "statusContact": "来电确认",
     "items": {
@@ -108,7 +107,7 @@
           "occupancy": { "label": "入住形式" },
           "bathroom": { "label": "卫浴" },
           "monthly": { "label": "月费", "note": "价格" },
-          "note": { "label": "备注", "note": "是否与 B 房为同一间？" }
+          "available": { "label": "可入住", "note": "日期" }
         }
       },
       "d": {
@@ -118,7 +117,7 @@
         "specs": {
           "type": { "label": "房型", "value": "使用翻新卫浴的房间" },
           "occupancy": { "label": "入住形式" },
-          "bathroom": { "label": "卫浴", "value": "共用或独立 —" },
+          "bathroom": { "label": "卫浴", "value": "共用或独立" },
           "monthly": { "label": "月费", "note": "价格" },
           "available": { "label": "可入住", "note": "日期" }
         }
@@ -126,7 +125,6 @@
     }
   },
   "meals": {
-    "eyebrow": "03 — 餐食与日常",
     "h2": "餐食在住所内烹制，大家一起用餐",
     "body": "学生在餐桌上用餐，而不是在房间里吃饭，作息更规律，气氛也更融洽。在约定时间内，学生可以使用厨房准备饮品、点心或自己想吃的食物。",
     "imageAlts": {
@@ -144,7 +142,6 @@
     }
   },
   "support": {
-    "eyebrow": "04 — 照顾与住所生活",
     "heading": "住家照顾具体包含什么",
     "items": {
       "host": { "title": "住家照顾者", "body": "与学生同住，负责做饭、维持公共区域整洁，是住客日常的第一联系人。", "note": "确认职责范围" },
@@ -156,7 +153,6 @@
     }
   },
   "transport": {
-    "eyebrow": "05 — 接送与位置",
     "h2": "提供指定学校路线的接送服务",
     "body": "接送仅限已确认的路线，名额有限，并非覆盖周边所有学校。确定入住日期前，请先确认所在学校是否在服务范围内。",
     "addressLine1": "安大略省北约克",
@@ -174,7 +170,7 @@
     }
   },
   "gallery": {
-    "eyebrow": "06 — 相册",
+    "eyebrow": "相册",
     "h2": "住所实景",
     "intro": "以下为房屋实拍照片，点击任意图片可放大查看。",
     "lightboxLabel": "住所照片",
@@ -213,9 +209,9 @@
     }
   },
   "contact": {
-    "eyebrow": "07 — 咨询",
+    "eyebrow": "咨询",
     "h2": "咨询空房或预约看房",
-    "body": "房间需经沟通确认，不提供即时预订。请留下学生的基本情况，我们会回覆目前的空房、价格与看房时间。",
+    "body": "房间需经沟通确认，不提供即时预订。请留下学生的基本情况，我们会回复目前的空房、价格与看房时间。",
     "phoneNote": "可电话或短信 · 中文／English ·",
     "form": {
       "fields": {
@@ -236,15 +232,15 @@
         "c": "房间 C",
         "d": "房间 D"
       },
-      "replyLanguage": { "label": "回覆语言：", "dataLabel": "回覆语言" },
+      "replyLanguage": { "label": "回复语言：", "dataLabel": "回复语言" },
       "submit": "发送咨询",
-      "privacyBody": "您提供的资料仅用于回覆本次咨询。"
+      "privacyBody": "您提供的资料仅用于回复本次咨询。"
     },
     "sent": {
       "heading": "咨询内容已准备好",
       "bodyBeforePhone": "在线提交功能尚未接通。可将内容以短信发送，或致电",
       "bodyAfterPhone": "，我们会在",
-      "bodyAfterResponseTime": " 内回覆。",
+      "bodyAfterResponseTime": " 内回复。",
       "sendSms": "以短信发送",
       "edit": "返回修改"
     }

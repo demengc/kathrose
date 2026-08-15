@@ -20,9 +20,31 @@ function loadMeta(locale: 'en' | 'zh'): LocaleMeta {
 }
 
 /**
+ * Site origin used to absolutise canonical, hreflang, og:image and the
+ * JSON-LD image. Open Graph consumers (Facebook, LinkedIn, WhatsApp, WeChat,
+ * iMessage) drop relative image URLs silently, so this is the one value to
+ * set once the domain is registered: `SITE_ORIGIN=https://… pnpm build`.
+ */
+let originWarned = false
+function siteOrigin(): string {
+  const raw = process.env.SITE_ORIGIN?.trim().replace(/\/+$/, '') ?? ''
+  if (!raw) {
+    if (originWarned) return ''
+    originWarned = true
+    console.warn(
+      '\n  SITE_ORIGIN is not set: canonical/hreflang/og:image stay root-relative,\n' +
+        '  so link previews will have no photograph. Set it before launch.\n',
+    )
+    return ''
+  }
+  return raw
+}
+
+/**
  * Substitutes marker comments in each entry HTML with copy from the matching
  * locale's `meta` block, so title/description/OG copy/JSON-LD description are
- * single-sourced from src/locales/*.json instead of hand-duplicated per file.
+ * single-sourced from src/locales/*.json instead of hand-duplicated per file,
+ * and expands %ORIGIN% in the head's URLs.
  */
 function headMeta(): Plugin {
   const markers: Record<keyof LocaleMeta, string> = {
@@ -32,6 +54,8 @@ function headMeta(): Plugin {
     ogDescription: 'OG_DESCRIPTION',
     jsonLdDescription: 'JSONLD_DESCRIPTION',
   }
+
+  const origin = siteOrigin()
 
   return {
     name: 'kathrose-head-meta',
@@ -50,6 +74,7 @@ function headMeta(): Plugin {
         for (const [key, marker] of Object.entries(markers) as [keyof LocaleMeta, string][]) {
           out = out.replaceAll(`<!--${marker}-->`, meta[key])
         }
+        out = out.replaceAll('%ORIGIN%', origin)
         out = out.replace(/\sdata-href=/g, ' href=')
         return out
       },
@@ -57,8 +82,55 @@ function headMeta(): Plugin {
   }
 }
 
+/**
+ * Emits robots.txt and, when SITE_ORIGIN is known, a two-entry sitemap that
+ * declares both locales as hreflang alternates of each other. Sitemaps
+ * require absolute URLs, so without an origin only robots.txt is written.
+ */
+function siteFiles(): Plugin {
+  const origin = siteOrigin()
+
+  return {
+    name: 'kathrose-site-files',
+    apply: 'build',
+    generateBundle() {
+      // Client build only: the SSR pass in `pnpm build` is a throwaway
+      // bundle for prerendering, not a deployable directory.
+      if (this.environment.name !== 'client') return
+
+      const robots = origin
+        ? `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`
+        : `User-agent: *\nAllow: /\n`
+      this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robots })
+
+      if (!origin) return
+
+      const pages = [
+        { loc: `${origin}/`, lang: 'en' },
+        { loc: `${origin}/zh/`, lang: 'zh-Hans' },
+      ]
+      const alternates = pages
+        .map((p) => `    <xhtml:link rel="alternate" hreflang="${p.lang}" href="${p.loc}"/>`)
+        .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${origin}/"/>`)
+        .join('\n')
+      const urls = pages
+        .map((p) => `  <url>\n    <loc>${p.loc}</loc>\n${alternates}\n  </url>`)
+        .join('\n')
+      this.emitFile({
+        type: 'asset',
+        fileName: 'sitemap.xml',
+        source:
+          '<?xml version="1.0" encoding="UTF-8"?>\n' +
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n' +
+          '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
+          `${urls}\n</urlset>\n`,
+      })
+    },
+  }
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), imagetools(), headMeta()],
+  plugins: [react(), tailwindcss(), imagetools(), headMeta(), siteFiles()],
   build: {
     rollupOptions: {
       input: {

@@ -18,14 +18,6 @@ export function useLightbox(slides: LightboxSlide[]) {
 
   const isOpen = index !== -1
 
-  const show = useCallback(
-    (i: number) =>
-      setIndex((current) =>
-        current === -1 ? current : ((i % slides.length) + slides.length) % slides.length,
-      ),
-    [slides.length],
-  )
-
   const open = useCallback(
     (i: number) => {
       lastFocused.current = document.activeElement as HTMLElement | null
@@ -97,7 +89,6 @@ export function useLightbox(slides: LightboxSlide[]) {
     close,
     next,
     prev,
-    show,
     closeBtnRef,
     dialogRef,
   }

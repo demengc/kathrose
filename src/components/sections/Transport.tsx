@@ -19,7 +19,6 @@ export function Transport() {
     <section id="transport" className="section section--dark">
       <div className="wrap split split--narrow split--top">
         <div className="measure">
-          <p className="eyebrow">{t('transport.eyebrow')}</p>
           <h2 className="h2">{t('transport.h2')}</h2>
           <p className="body" style={{ marginBottom: 30 }}>
             {t('transport.body')}

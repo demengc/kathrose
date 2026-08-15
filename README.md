@@ -1,8 +1,8 @@
-# Kathrose House — website
+# 25 Kathrose Drive — website
 
 Bilingual marketing site for the supervised student residence at
 25 Kathrose Drive, North York, built with React + Vite + TypeScript +
-Tailwind CSS + react-i18next, against the strategy in [PLAN.md](PLAN.md).
+Tailwind CSS + react-i18next.
 
 ## Structure
 
@@ -15,18 +15,35 @@ src/components/        Layout shell + one component per page section
 src/content/           Non-translatable structure (room order, image list)
 src/hooks/             useLightbox, useInquiryForm (ported from the old vanilla JS)
 src/assets/images/     Source photographs, run through vite-imagetools
+src/assets/fonts/      Self-hosted Newsreader + Libre Franklin (variable woff2)
+src/prerender.tsx      Build-time render entry (see "Prerendering")
+scripts/prerender.js   Post-build pass that injects the rendered markup
+tests/                 Assertions against the built output, not the components
 public/og/front.jpg    Stable-URL image for og:image / JSON-LD
+public/favicon.svg     Site icon
 ```
 
-Requires Node.js. Install once, then:
+Toolchain versions (Node, pnpm) are pinned in `mise.toml`. With
+[mise](https://mise.jdx.dev) installed, `mise install` provisions both; the
+versions there are also the source of truth if you'd rather install by hand.
 
 ```sh
-npm install
-npm run dev       # local dev server
-npm run build     # production build → dist/index.html + dist/zh/index.html
-npm run preview   # serve the production build locally
-npm test          # vitest smoke suite
+pnpm install
+pnpm dev          # local dev server
+pnpm build        # production build → dist/index.html + dist/zh/index.html
+pnpm preview      # serve the production build locally
+pnpm test         # vitest suite (run after a build for the compiled-CSS checks)
 ```
+
+Set `SITE_ORIGIN` for a deployable build — it absolutises `canonical`,
+`hreflang`, `og:image`, the JSON-LD image, and emits `sitemap.xml`:
+
+```sh
+SITE_ORIGIN=https://example.ca pnpm build
+```
+
+Without it the build still succeeds, warns, and leaves those URLs
+root-relative — link previews then ship without a photograph.
 
 `index.html` and `zh/index.html` are real, separate static documents (a Vite
 multi-page-app build), each with its own correct `<title>`, meta description,
@@ -50,6 +67,22 @@ HTML files.
 Prices, availability, meals, and transportation facts must stay equivalent
 across the two locale files. Emphasis may differ; facts may not.
 
+## Prerendering
+
+`pnpm build` runs three steps: the client build, an SSR build of
+`src/prerender.tsx`, then `scripts/prerender.js`, which renders both locales
+with `react-dom/server` and injects the markup into each entry's
+`<div id="root">`. The shipped HTML therefore carries all the copy, the
+address, the phone number, and all 23 `<img>` elements before any JavaScript
+runs — which is what search engines and the link-preview scrapers behind
+WeChat, WhatsApp, and iMessage actually read. The client bundle hydrates that
+markup rather than replacing it.
+
+The app has no data fetching, no router, and no client-only branches, so the
+prerendered markup is exactly what the client renders; a hydration mismatch
+means a component started depending on something that differs between build
+and browser.
+
 ## JavaScript
 
 The lightbox (Esc / arrow keys / focus trap / focus restore) and the
@@ -60,7 +93,7 @@ markup either way.
 
 ## Before this goes live
 
-The site currently carries every unresolved fact from PLAN.md §2 as a visible
+The site currently carries every unresolved fact as a visible
 `[PLACEHOLDER — …]` / `[CONFIRM — …]` marker (the `Placeholder` component in
 `src/components/ui/Placeholder.tsx`). **Placeholders must not ship.** Find
 them all with:
@@ -75,17 +108,28 @@ Also outstanding:
    currently hands the visitor a prefilled `sms:` message rather than
    pretending the details were sent (`src/hooks/useInquiryForm.ts`). Once an
    endpoint exists, wire a real submit handler and drop the SMS fallback.
-2. **Absolute URLs.** `canonical`, `hreflang`, and `og:image` use relative
-   paths until the domain is registered (PLAN.md §3).
+2. **Absolute URLs.** Set `SITE_ORIGIN` at build time once the domain is
+   registered. Everything else is wired through it.
 3. **Room photography.** Room C has no photograph; it renders a hatched
-   "photograph pending" panel. See the shot list in PLAN.md §8.
-4. **Availability stamp.** The Rooms section shows an "Availability last
+   "photograph pending" panel.
+4. **Availability stamp.** The Rooms intro carries an "Availability last
    updated" date. Keep it current or remove it — a stale date is worse than
-   "Contact for current availability" (PLAN.md §11).
+   "Contact for current availability".
+5. **Form validation copy.** The inquiry form relies on native browser
+   validation messages; written ones would be preferable.
+
+`VITE_LAUNCH=1 pnpm test` turns rule 1 above into a failing test: it asserts no
+`[PLACEHOLDER …]` / `[CONFIRM …]` / `[PHOTOGRAPH …]` marker renders in either
+locale.
 
 ## Accessibility notes
 
-- All text/background pairings in the palette meet WCAG AA at their sizes.
+- All text/background pairings in the palette meet WCAG AA at their sizes,
+  including the hero copy over its photograph (measured per-pixel against the
+  composited scrim: worst pixel 4.67:1 against a 4.5:1 requirement).
+- Form-control borders use `--color-control-line`, which clears the 3:1
+  non-text contrast floor (WCAG 2.1 SC 1.4.11); the decorative hairlines
+  elsewhere do not need to.
 - Every photograph has descriptive alternative text; the two language files
   carry independently written alt text, not translations of each other.
 - The gallery is fully keyboard operable and returns focus to the thumbnail

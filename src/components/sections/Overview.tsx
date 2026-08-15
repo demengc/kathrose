@@ -10,7 +10,6 @@ export function Overview() {
       <div className="split">
         <div>
           <div className="measure">
-            <p className="eyebrow">{t('overview.eyebrow')}</p>
             <h2 className="h2">{t('overview.h2')}</h2>
             {body.map((paragraph, i) => (
               <p className="body" key={i}>
@@ -23,19 +22,19 @@ export function Overview() {
           <Picture
             file="living-entry.jpg"
             alt={t('overview.imageAlts.livingEntry')}
-            className="span-2 h-300"
+            className="span-2 ph-300"
             sizes="(min-width: 700px) 50vw, 100vw"
           />
           <Picture
             file="backyard.jpg"
             alt={t('overview.imageAlts.backyard')}
-            className="h-200"
+            className="ph-200"
             sizes="(min-width: 700px) 25vw, 50vw"
           />
           <Picture
             file="living-room.jpg"
             alt={t('overview.imageAlts.livingRoom')}
-            className="h-200"
+            className="ph-200"
             sizes="(min-width: 700px) 25vw, 50vw"
           />
         </div>
