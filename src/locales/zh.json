@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "title": "Kathrose House — 北约克学生寄宿住所",
+    "description": "位于北约克 25 Kathrose Drive 的学生寄宿住所。提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送。",
+    "ogTitle": "Kathrose House — 北约克学生寄宿住所",
+    "ogDescription": "提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送。",
+    "jsonLdDescription": "提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送的学生寄宿住所。"
+  },
+  "nav": {
+    "skipLink": "跳至主要内容",
+    "sectionsLabel": "页面导航",
+    "languageLabel": "语言",
+    "overview": "住所介绍",
+    "rooms": "房间",
+    "meals": "餐食起居",
+    "transport": "接送与位置",
+    "gallery": "相册",
+    "faq": "常见问题",
+    "mobileCall": "电话／短信"
+  },
+  "placeholder": {
+    "umbrellaBrand": "umbrella brand",
+    "umbrellaBrandDomain": "umbrella brand & domain",
+    "accommodationTerms": "accommodation terms",
+    "privacyPolicy": "privacy policy",
+    "date": "日期",
+    "privacyStatement": "隐私说明",
+    "responseTime": "回覆时间",
+    "contactHours": "联系时间"
+  },
+  "hero": {
+    "imageAlt": "Kathrose House 的餐厅区域，落地门通往花园",
+    "eyebrow": "学生寄宿住所 · 安大略省北约克",
+    "h1": "北约克舒适学生寄宿住所",
+    "lede": "提供家具齐全的房间、日常餐食、住家照顾，以及指定学校路线接送。",
+    "ctaAvailability": "咨询空房",
+    "ctaExplore": "查看住所",
+    "strip": {
+      "furnished": { "title": "家具齐全", "body": "床铺、收纳与书桌均已配备。" },
+      "meals": { "title": "日常餐食", "body": "住所内烹制，已包含在月费中。" },
+      "host": { "title": "住家照顾", "body": "有成年人长期在住所内照应。" },
+      "transport": { "title": "指定路线接送", "body": "按已确认路线接送上下学。" }
+    }
+  },
+  "overview": {
+    "eyebrow": "01 — 住所介绍",
+    "h2": "有人照顾的家，而不是宿舍或单纯租房",
+    "body": [
+      "Kathrose House 位于北约克一条安静的街道，是一栋独立住宅。学生拥有自己的独立房间，与其他几位住客共用厨房、餐厅、客厅与花园。",
+      "住家照顾者与学生同住，负责准备三餐、维持公共区域整洁，日常随时可以联系。既适合家长希望有成年人照应的中学生，也适合希望安心学习、生活稳定的大专院校学生。",
+      "住客需保持公共区域整洁，遵守学习与安静时段安排，并遵守入住时确认的住所守则。"
+    ],
+    "imageAlts": {
+      "livingEntry": "前厅与客厅，凸窗采光充足",
+      "backyard": "后院草坪、石板小径与成年树木",
+      "livingRoom": "公共客厅，配有沙发与天窗"
+    }
+  },
+  "included": {
+    "heading": "费用包含",
+    "items": {
+      "host": { "title": "住家照顾", "body": "有成年人在住所内同住，负责日常起居安排。" },
+      "meals": { "title": "日常餐食", "body": "在住所内烹制。", "note": "每日餐数与时间" },
+      "rooms": { "title": "家具齐全的房间", "body": "每间房配有床铺、收纳空间与书桌。" },
+      "transport": { "title": "指定路线接送", "body": "仅限已确认的路线。", "note": "路线" },
+      "shared": { "title": "公共空间", "body": "客厅、餐厅、花园、露台与阳台。" },
+      "utilities": { "title": "水电与网络", "note": "水电、网络、洗衣安排" }
+    }
+  },
+  "rooms": {
+    "eyebrow": "02 — 房间",
+    "h2": "房间与月费",
+    "intro": "以下房间资料为暂定内容，仍待确认。空房情况为人工更新，安排入住前请先来电或短信确认。",
+    "updatedLabel": "Availability last updated:",
+    "note": "除房间另有注明外，各房月费均含餐食、水电与网络。押金、最短入住期与付款方式于入住前以书面确认。",
+    "statusContact": "来电确认",
+    "items": {
+      "a": {
+        "name": "房间 A",
+        "imageAlt": "大房间，配有两张床、五斗柜，并可通往阳台",
+        "cta": "咨询房间 A",
+        "specs": {
+          "beds": { "label": "床铺", "value": "两张 Queen 床" },
+          "occupancy": { "label": "入住形式", "note": "合住、灵活安排或家长陪读" },
+          "bathroom": { "label": "卫浴" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "available": { "label": "可入住", "note": "日期" }
+        }
+      },
+      "b": {
+        "name": "房间 B",
+        "imageAlt": "明亮房间，配有 Queen 床、扶手椅与实木地板",
+        "cta": "咨询房间 B",
+        "specs": {
+          "type": { "label": "房型", "value": "朝南独立房" },
+          "occupancy": { "label": "入住形式", "value": "一位学生" },
+          "bathroom": { "label": "卫浴" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "available": { "label": "可入住", "note": "日期" }
+        }
+      },
+      "c": {
+        "name": "房间 C",
+        "photoPending": "[PHOTOGRAPH PENDING — 带步入式衣帽间的房间]",
+        "cta": "咨询房间 C",
+        "specs": {
+          "type": { "label": "房型", "value": "大房间，配超大步入式衣帽间" },
+          "occupancy": { "label": "入住形式" },
+          "bathroom": { "label": "卫浴" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "note": { "label": "备注", "note": "是否与 B 房为同一间？" }
+        }
+      },
+      "d": {
+        "name": "房间 D",
+        "imageAlt": "翻新过的卫浴，配玻璃淋浴间、大理石瓷砖与窗户",
+        "cta": "咨询房间 D",
+        "specs": {
+          "type": { "label": "房型", "value": "使用翻新卫浴的房间" },
+          "occupancy": { "label": "入住形式" },
+          "bathroom": { "label": "卫浴", "value": "共用或独立 —" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "available": { "label": "可入住", "note": "日期" }
+        }
+      }
+    }
+  },
+  "meals": {
+    "eyebrow": "03 — 餐食与日常",
+    "h2": "餐食在住所内烹制，大家一起用餐",
+    "body": "学生在餐桌上用餐，而不是在房间里吃饭，作息更规律，气氛也更融洽。在约定时间内，学生可以使用厨房准备饮品、点心或自己想吃的食物。",
+    "imageAlts": {
+      "kitchen": "开放式厨房，配石材中岛、燃气灶具，后方为餐厅",
+      "diningRoom": "餐厅内可坐六人的圆桌，旁为通往花园的门",
+      "backPatio": "屋后的石板露台与木平台"
+    },
+    "datalist": {
+      "perDay": { "label": "每日餐数" },
+      "weekday": { "label": "平日时间" },
+      "weekend": { "label": "周末时间" },
+      "cuisine": { "label": "餐食种类" },
+      "dietary": { "label": "饮食需求", "note": "可配合的范围" },
+      "kitchenAccess": { "label": "厨房使用", "note": "时间与限制" }
+    }
+  },
+  "support": {
+    "eyebrow": "04 — 照顾与住所生活",
+    "heading": "住家照顾具体包含什么",
+    "items": {
+      "host": { "title": "住家照顾者", "body": "与学生同住，负责做饭、维持公共区域整洁，是住客日常的第一联系人。", "note": "确认职责范围" },
+      "quietHours": { "title": "学习与安静时段", "body": "晚间设有安静时段，方便大家学习休息。", "note": "时间" },
+      "visitors": { "title": "访客与外宿", "note": "访客规定与外宿安排" },
+      "parentComm": { "title": "与家长沟通", "body": "未满 18 岁的学生，家长可与照顾者约定固定沟通时间。", "note": "频率与方式" },
+      "emergencies": { "title": "紧急情况", "note": "紧急联络与处理流程" },
+      "houseRules": { "title": "住所守则", "body": "入住时确认并签署，包含公共区域、访客与安静时段等安排。", "note": "现行版本" }
+    }
+  },
+  "transport": {
+    "eyebrow": "05 — 接送与位置",
+    "h2": "提供指定学校路线的接送服务",
+    "body": "接送仅限已确认的路线，名额有限，并非覆盖周边所有学校。确定入住日期前，请先确认所在学校是否在服务范围内。",
+    "addressLine1": "安大略省北约克",
+    "addressLine2": "25 Kathrose Drive, M3B 1G7",
+    "openMaps": "在地图中打开",
+    "callAboutRoutes": "来电咨询路线",
+    "datalist": {
+      "routes": { "label": "服务路线", "note": "学校与区域" },
+      "morningPickup": { "label": "早上接送", "note": "时间段" },
+      "afternoonReturn": { "label": "下午返回", "note": "时间段" },
+      "days": { "label": "服务日" },
+      "cost": { "label": "费用", "note": "已含或另计" },
+      "transit": { "label": "最近公交", "note": "站点、路线、步行时间" },
+      "capacity": { "label": "名额", "note": "条件与上限" }
+    }
+  },
+  "gallery": {
+    "eyebrow": "06 — 相册",
+    "h2": "住所实景",
+    "intro": "以下为房屋实拍照片，点击任意图片可放大查看。",
+    "lightboxLabel": "住所照片",
+    "lightbox": { "close": "关闭", "prev": "上一张", "next": "下一张" },
+    "alts": {
+      "front": "25 Kathrose Drive 房屋正面，设有门廊与车道",
+      "back": "房屋背面，设有木平台、阳台与草坪",
+      "backyard": "后院草坪、石板小径与野餐桌",
+      "backPatio": "石板露台与通往后平台的台阶",
+      "balcony": "二楼阳台，配户外座椅与矮桌",
+      "livingEntry": "玄关连接前方客厅",
+      "livingRoom": "公共客厅，配沙发、天窗与大面窗户",
+      "kitchen": "厨房，配石材中岛与标准尺寸灶具",
+      "diningRoom": "餐厅，配可坐六人的圆桌",
+      "diningView": "餐厅区域，落地门通往花园",
+      "primaryBedroom": "大房间，配两张床并可通往阳台",
+      "bedroom": "房间，配 Queen 床、五斗柜与扶手椅",
+      "bathroom": "翻新卫浴，配玻璃淋浴间与大理石饰面"
+    }
+  },
+  "faq": {
+    "heading": "家长常见问题",
+    "items": {
+      "who": { "question": "哪些学生可以入住？", "body": "中学生以及大专院校学生。", "note": "最低年龄与条件" },
+      "roomsPrivate": { "question": "房间是独立还是合住？", "body": "两种安排都有，详见房间一节。", "note": "逐间确认" },
+      "priceIncludes": { "question": "月费包含哪些内容？", "body": "房间、餐食、水电与网络。", "note": "洗衣、接送及不含项目" },
+      "schools": { "question": "接送覆盖哪些学校？", "body": "仅限指定路线，名额有限。", "note": "路线清单" },
+      "dietary": { "question": "可以配合特殊饮食需求吗？", "note": "可配合与不可配合的范围" },
+      "parentStay": { "question": "家长可以陪读同住吗？", "note": "该选项是否仍提供及具体条件" },
+      "minStay": { "question": "最短入住多久？需要押金吗？", "note": "最短入住期、押金与付款方式" },
+      "availability": {
+        "question": "如何确认空房、如何安排看房？",
+        "bodyBeforePhone": "本页空房情况为人工更新。请致电或发短信至",
+        "bodyAfterPhone": "，或填写下方咨询表，我们会确认当前房间并安排看房。"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "07 — 咨询",
+    "h2": "咨询空房或预约看房",
+    "body": "房间需经沟通确认，不提供即时预订。请留下学生的基本情况，我们会回覆目前的空房、价格与看房时间。",
+    "phoneNote": "可电话或短信 · 中文／English ·",
+    "form": {
+      "fields": {
+        "student": "学生姓名",
+        "age": "年龄或年级",
+        "school": "学校（在读或计划就读）",
+        "movein": "希望入住日期",
+        "room": "意向房间",
+        "contact": "联系人姓名",
+        "reach": "电话或邮箱",
+        "needs": "饮食或接送需求",
+        "message": "其他说明"
+      },
+      "roomOptions": {
+        "none": "没有特别偏好",
+        "a": "房间 A",
+        "b": "房间 B",
+        "c": "房间 C",
+        "d": "房间 D"
+      },
+      "replyLanguage": { "label": "回覆语言：", "dataLabel": "回覆语言" },
+      "submit": "发送咨询",
+      "privacyBody": "您提供的资料仅用于回覆本次咨询。"
+    },
+    "sent": {
+      "heading": "咨询内容已准备好",
+      "bodyBeforePhone": "在线提交功能尚未接通。可将内容以短信发送，或致电",
+      "bodyAfterPhone": "，我们会在",
+      "bodyAfterResponseTime": " 内回覆。",
+      "sendSms": "以短信发送",
+      "edit": "返回修改"
+    }
+  }
+}

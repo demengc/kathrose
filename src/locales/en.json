@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "title": "Kathrose House — Student Residence, North York",
+    "description": "A supervised student residence at 25 Kathrose Drive, North York. Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
+    "ogTitle": "Kathrose House — Student Residence, North York",
+    "ogDescription": "Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
+    "jsonLdDescription": "Supervised student residence with furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes."
+  },
+  "nav": {
+    "skipLink": "Skip to content",
+    "sectionsLabel": "Sections",
+    "languageLabel": "Language",
+    "overview": "Overview",
+    "rooms": "Rooms",
+    "meals": "Meals & Living",
+    "transport": "Transportation",
+    "gallery": "Gallery",
+    "faq": "FAQ",
+    "mobileCall": "Call or text"
+  },
+  "placeholder": {
+    "umbrellaBrand": "umbrella brand",
+    "umbrellaBrandDomain": "umbrella brand & domain",
+    "accommodationTerms": "accommodation terms",
+    "privacyPolicy": "privacy policy",
+    "date": "date",
+    "privacyStatement": "privacy statement",
+    "responseTime": "response time",
+    "contactHours": "hours"
+  },
+  "hero": {
+    "imageAlt": "Dining area at Kathrose House with sliding doors opening to the garden",
+    "eyebrow": "Student residence · North York, Ontario",
+    "h1": "A comfortable student home in North York",
+    "lede": "Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
+    "ctaAvailability": "Check availability",
+    "ctaExplore": "Explore the residence",
+    "strip": {
+      "furnished": { "title": "Furnished rooms", "body": "Bed, storage, and study setup provided." },
+      "meals": { "title": "Prepared meals", "body": "Cooked on site and included in the monthly price." },
+      "host": { "title": "Resident host on site", "body": "An adult lives in the house day to day." },
+      "transport": { "title": "Select-route transportation", "body": "Pickup and drop-off on confirmed routes." }
+    }
+  },
+  "overview": {
+    "eyebrow": "01 — The residence",
+    "h2": "A supervised home, not a dormitory or a room rental",
+    "body": [
+      "Kathrose House is a detached family home on a quiet North York street. Students have their own furnished room and share the kitchen, dining room, living areas, and garden with a small group of other residents.",
+      "A resident host lives in the house, prepares meals, keeps the shared spaces in order, and is available day to day. The house suits high-school students whose families want an adult present, and post-secondary students who want a settled, study-oriented place to live.",
+      "Residents are expected to keep shared spaces tidy, respect study and quiet hours, and follow the house rules agreed at move-in."
+    ],
+    "imageAlts": {
+      "livingEntry": "Front living room and entrance with natural light from a bay window",
+      "backyard": "Landscaped back garden with lawn, stone path, and mature trees",
+      "livingRoom": "Shared living room with sofas and skylights"
+    }
+  },
+  "included": {
+    "heading": "What is included",
+    "items": {
+      "host": { "title": "Resident host", "body": "An adult lives on site and manages day-to-day household routines." },
+      "meals": { "title": "Prepared meals", "body": "Meals are cooked in the house.", "note": "meals per day & schedule" },
+      "rooms": { "title": "Furnished rooms", "body": "Each room includes a bed, storage, and a study setup." },
+      "transport": { "title": "Select-route transportation", "body": "Pickup and drop-off along confirmed routes only.", "note": "routes" },
+      "shared": { "title": "Shared living space", "body": "Living room, dining room, garden, patio, and balcony." },
+      "utilities": { "title": "Utilities and Wi-Fi", "note": "included utilities, Wi-Fi, laundry access" }
+    }
+  },
+  "rooms": {
+    "eyebrow": "02 — Rooms",
+    "h2": "Rooms and monthly rates",
+    "intro": "Room details below are provisional and awaiting confirmation. Availability is updated manually — call or text to confirm before planning a move-in.",
+    "updatedLabel": "Availability last updated:",
+    "note": "Every rate includes meals, utilities, and Wi-Fi unless noted otherwise on the room. Deposit, minimum stay, and payment terms are confirmed in writing before move-in.",
+    "statusContact": "Contact for status",
+    "items": {
+      "a": {
+        "name": "Room A",
+        "imageAlt": "Large bedroom with two beds, dresser, and sliding door to a balcony",
+        "cta": "Ask about Room A",
+        "specs": {
+          "beds": { "label": "Beds", "value": "Two queen beds" },
+          "occupancy": { "label": "Occupancy", "note": "shared, flexible, or parent + student" },
+          "bathroom": { "label": "Bathroom" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "available": { "label": "Available", "note": "date" }
+        }
+      },
+      "b": {
+        "name": "Room B",
+        "imageAlt": "Bright bedroom with a queen bed, armchair, and hardwood floor",
+        "cta": "Ask about Room B",
+        "specs": {
+          "type": { "label": "Type", "value": "South-facing private room" },
+          "occupancy": { "label": "Occupancy", "value": "One student" },
+          "bathroom": { "label": "Bathroom" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "available": { "label": "Available", "note": "date" }
+        }
+      },
+      "c": {
+        "name": "Room C",
+        "photoPending": "[PHOTOGRAPH PENDING — suite with walk-in closet]",
+        "cta": "Ask about Room C",
+        "specs": {
+          "type": { "label": "Type", "value": "Large room with oversized walk-in closet" },
+          "occupancy": { "label": "Occupancy" },
+          "bathroom": { "label": "Bathroom" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "note": { "label": "Note", "note": "same room as B?" }
+        }
+      },
+      "d": {
+        "name": "Room D",
+        "imageAlt": "Renovated bathroom with a glass shower, marble tile, and window",
+        "cta": "Ask about Room D",
+        "specs": {
+          "type": { "label": "Type", "value": "Room served by the renovated bathroom" },
+          "occupancy": { "label": "Occupancy" },
+          "bathroom": { "label": "Bathroom", "value": "Shared or private —" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "available": { "label": "Available", "note": "date" }
+        }
+      }
+    }
+  },
+  "meals": {
+    "eyebrow": "03 — Meals and daily life",
+    "h2": "Meals are cooked in the house and eaten together",
+    "body": "Students eat at the dining table rather than in their rooms, which keeps the house sociable and the routine predictable. The kitchen is open to residents for drinks, snacks, and their own cooking within agreed hours.",
+    "imageAlts": {
+      "kitchen": "Open kitchen with a stone island, gas range, and dining area beyond",
+      "diningRoom": "Dining room with a round table for six beside garden-facing doors",
+      "backPatio": "Stone patio and deck at the back of the house"
+    },
+    "datalist": {
+      "perDay": { "label": "Meals per day" },
+      "weekday": { "label": "Weekday schedule" },
+      "weekend": { "label": "Weekend schedule" },
+      "cuisine": { "label": "Typical cuisine" },
+      "dietary": { "label": "Dietary needs", "note": "what can be accommodated" },
+      "kitchenAccess": { "label": "Kitchen access", "note": "hours and limits" }
+    }
+  },
+  "support": {
+    "eyebrow": "04 — Support and house life",
+    "heading": "What on-site support actually means",
+    "items": {
+      "host": { "title": "The resident host", "body": "Lives in the house, cooks, keeps shared spaces in order, and is the first point of contact for residents.", "note": "confirmed scope of the role" },
+      "quietHours": { "title": "Study and quiet hours", "body": "Quiet hours keep evenings workable for everyone.", "note": "hours" },
+      "visitors": { "title": "Visitors and overnight", "note": "visitor policy, overnight and away-from-house arrangements" },
+      "parentComm": { "title": "Parent communication", "body": "For students under 18, families can agree a regular check-in with the host.", "note": "frequency and channel" },
+      "emergencies": { "title": "Emergencies", "note": "emergency contact and procedure" },
+      "houseRules": { "title": "House rules", "body": "Agreed and signed at move-in, covering shared spaces, guests, and quiet hours.", "note": "link to current version" }
+    }
+  },
+  "transport": {
+    "eyebrow": "05 — Transportation and location",
+    "h2": "Transportation is available along select school routes",
+    "body": "Residence transportation runs on confirmed routes only, with limited capacity. It is not a service to every school in the area. Confirm your school before you commit to a move-in date.",
+    "addressLine1": "25 Kathrose Drive",
+    "addressLine2": "North York, Ontario M3B 1G7",
+    "openMaps": "Open in Maps",
+    "callAboutRoutes": "Call about routes",
+    "datalist": {
+      "routes": { "label": "Routes served", "note": "schools and areas" },
+      "morningPickup": { "label": "Morning pickup", "note": "window" },
+      "afternoonReturn": { "label": "Afternoon return", "note": "window" },
+      "days": { "label": "Days offered" },
+      "cost": { "label": "Cost", "note": "included or additional" },
+      "transit": { "label": "Nearest transit", "note": "stops, routes, walking time" },
+      "capacity": { "label": "Capacity", "note": "eligibility and limits" }
+    }
+  },
+  "gallery": {
+    "eyebrow": "06 — Gallery",
+    "h2": "The house as it is today",
+    "intro": "Photographs of the actual property. Select any image to view it larger.",
+    "lightboxLabel": "Property photographs",
+    "lightbox": { "close": "Close", "prev": "Previous image", "next": "Next image" },
+    "alts": {
+      "front": "Front exterior of 25 Kathrose Drive with covered porch and driveway",
+      "back": "Rear elevation with deck, balcony, and lawn",
+      "backyard": "Back garden with lawn, stone path, and picnic table",
+      "backPatio": "Stone patio and steps up to the rear deck",
+      "balcony": "Upper balcony with outdoor seating and a low table",
+      "livingEntry": "Entrance hall opening onto the front living room",
+      "livingRoom": "Shared living room with sofas, skylights, and large windows",
+      "kitchen": "Kitchen with stone island and full-size range",
+      "diningRoom": "Dining room with round table seating six",
+      "diningView": "Dining area with sliding doors to the garden",
+      "primaryBedroom": "Large bedroom with two beds and balcony access",
+      "bedroom": "Bedroom with queen bed, dresser, and armchair",
+      "bathroom": "Renovated bathroom with glass shower and marble finishes"
+    }
+  },
+  "faq": {
+    "heading": "Questions families ask",
+    "items": {
+      "who": { "question": "Who can live at Kathrose House?", "body": "High-school students, and college and university students.", "note": "minimum age and eligibility" },
+      "roomsPrivate": { "question": "Are rooms private or shared?", "body": "Both arrangements exist in the house. See the Rooms section for each room's occupancy.", "note": "confirm per room" },
+      "priceIncludes": { "question": "What does the monthly price include?", "body": "Room, meals, utilities, and Wi-Fi.", "note": "laundry, transportation, and any excluded items" },
+      "schools": { "question": "Which schools receive transportation?", "body": "Select routes only, with limited capacity.", "note": "route list" },
+      "dietary": { "question": "Can dietary needs be accommodated?", "note": "what can and cannot be accommodated" },
+      "parentStay": { "question": "Can a parent stay with a student?", "note": "confirm whether this option is current, and on what terms" },
+      "minStay": { "question": "What is the minimum stay, and is a deposit required?", "note": "minimum stay, deposit, payment terms" },
+      "availability": {
+        "question": "How is availability confirmed, and how do we arrange a viewing?",
+        "bodyBeforePhone": "Availability on this page is updated manually. Call or text",
+        "bodyAfterPhone": ", or send the inquiry form below, and we will confirm current rooms and arrange a visit."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "07 — Inquiry",
+    "h2": "Check availability or arrange a viewing",
+    "body": "Rooms are confirmed by conversation, not by instant booking. Tell us a little about the student and we will reply with current availability, pricing, and a time to visit.",
+    "phoneNote": "Call or text · English and 中文 ·",
+    "form": {
+      "fields": {
+        "student": "Student name",
+        "age": "Age or grade",
+        "school": "School (current or intended)",
+        "movein": "Desired move-in",
+        "room": "Preferred room",
+        "contact": "Contact name",
+        "reach": "Phone or email",
+        "needs": "Dietary or transportation needs",
+        "message": "Anything else"
+      },
+      "roomOptions": {
+        "none": "No preference",
+        "a": "Room A",
+        "b": "Room B",
+        "c": "Room C",
+        "d": "Room D"
+      },
+      "replyLanguage": { "label": "Reply language:", "dataLabel": "Reply language" },
+      "submit": "Send inquiry",
+      "privacyBody": "We use these details only to answer your inquiry."
+    },
+    "sent": {
+      "heading": "Your inquiry is ready to send",
+      "bodyBeforePhone": "Online submission is not connected yet. Send the details as a text message, or call",
+      "bodyAfterPhone": " — we reply within",
+      "bodyAfterResponseTime": ".",
+      "sendSms": "Send as a text message",
+      "edit": "Edit details"
+    }
+  }
+}

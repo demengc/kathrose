@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { defineConfig, type Plugin } from 'vite'
+import type { Plugin } from 'vite'
+import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { imagetools } from 'vite-imagetools'
@@ -14,7 +15,7 @@ interface LocaleMeta {
 }
 
 function loadMeta(locale: 'en' | 'zh'): LocaleMeta {
-  const raw = readFileSync(resolve(__dirname, `src/locales/${locale}.json`), 'utf-8')
+  const raw = readFileSync(resolve(import.meta.dirname, `src/locales/${locale}.json`), 'utf-8')
   return (JSON.parse(raw) as { meta: LocaleMeta }).meta
 }
 
@@ -51,8 +52,8 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        zh: resolve(__dirname, 'zh/index.html'),
+        main: resolve(import.meta.dirname, 'index.html'),
+        zh: resolve(import.meta.dirname, 'zh/index.html'),
       },
     },
   },
