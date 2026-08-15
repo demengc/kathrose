@@ -13,7 +13,7 @@ src/locales/en.json    All English copy, keyed by section
 src/locales/zh.json    All Chinese copy, keyed by section
 src/components/        Layout shell + one component per page section
 src/content/           Non-translatable structure (room order, image list)
-src/hooks/             useLightbox, useInquiryForm (ported from the old vanilla JS)
+src/hooks/             useLightbox (ported from the old vanilla JS)
 src/assets/images/     Source photographs, run through vite-imagetools
 src/assets/fonts/      Self-hosted Newsreader + Libre Franklin (variable woff2)
 src/prerender.tsx      Build-time render entry (see "Prerendering")
@@ -85,11 +85,11 @@ and browser.
 
 ## JavaScript
 
-The lightbox (Esc / arrow keys / focus trap / focus restore) and the
-inquiry-form-to-SMS fallback are React hooks (`useLightbox`,
-`useInquiryForm`) ported behavior-for-behavior from the original
-`assets/site.js`. Room facts, gallery images, and the phone number are plain
-markup either way.
+The lightbox (Esc / arrow keys / focus trap / focus restore) is a React hook
+(`useLightbox`) ported behavior-for-behavior from the original
+`assets/site.js`. Room facts, gallery images, the phone number, and the
+WeChat contact panel are plain markup either way — the site has no client
+data fetching or form submission.
 
 ## Before this goes live
 
@@ -104,10 +104,13 @@ grep -n '"note"\|"photoPending"' src/locales/en.json
 
 Also outstanding:
 
-1. **Inquiry endpoint.** No form backend is connected. On submit the form
-   currently hands the visitor a prefilled `sms:` message rather than
-   pretending the details were sent (`src/hooks/useInquiryForm.ts`). Once an
-   endpoint exists, wire a real submit handler and drop the SMS fallback.
+1. **WeChat ID and QR code.** Primary contact is WeChat, but no ID or QR
+   image exists yet. Set the real ID by replacing the
+   `placeholder.wechatId` note in `src/locales/{en,zh}.json` with real copy
+   wherever it's referenced, and drop the QR image into
+   `src/assets/images/` and point `SITE.wechatQrImage`
+   (`src/config/site.ts`) at its filename — `Contact.tsx` then renders the
+   real image instead of the pending panel automatically.
 2. **Absolute URLs.** Set `SITE_ORIGIN` at build time once the domain is
    registered. Everything else is wired through it.
 3. **Room photography.** Room C has no photograph; it renders a hatched
@@ -115,8 +118,6 @@ Also outstanding:
 4. **Availability stamp.** The Rooms intro carries an "Availability last
    updated" date. Keep it current or remove it — a stale date is worse than
    "Contact for current availability".
-5. **Form validation copy.** The inquiry form relies on native browser
-   validation messages; written ones would be preferable.
 
 `VITE_LAUNCH=1 pnpm test` turns rule 1 above into a failing test: it asserts no
 `[PLACEHOLDER …]` / `[CONFIRM …]` / `[PHOTOGRAPH …]` marker renders in either
@@ -127,9 +128,6 @@ locale.
 - All text/background pairings in the palette meet WCAG AA at their sizes,
   including the hero copy over its photograph (measured per-pixel against the
   composited scrim: worst pixel 4.67:1 against a 4.5:1 requirement).
-- Form-control borders use `--color-control-line`, which clears the 3:1
-  non-text contrast floor (WCAG 2.1 SC 1.4.11); the decorative hairlines
-  elsewhere do not need to.
 - Every photograph has descriptive alternative text; the two language files
   carry independently written alt text, not translations of each other.
 - The gallery is fully keyboard operable and returns focus to the thumbnail

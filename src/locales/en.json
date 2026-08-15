@@ -24,9 +24,8 @@
     "accommodationTerms": "accommodation terms",
     "privacyPolicy": "privacy policy",
     "date": "date",
-    "privacyStatement": "privacy statement",
-    "responseTime": "response time",
-    "contactHours": "hours"
+    "contactHours": "hours",
+    "wechatId": "ID"
   },
   "hero": {
     "imageAlt": "Dining area at 25 Kathrose Drive with sliding doors opening to the garden",
@@ -203,46 +202,24 @@
       "minStay": { "question": "What is the minimum stay, and is a deposit required?", "note": "minimum stay, deposit, payment terms" },
       "availability": {
         "question": "How is availability confirmed, and how do we arrange a viewing?",
-        "bodyBeforePhone": "Availability on this page is updated manually. Call or text",
-        "bodyAfterPhone": ", or send the inquiry form below, and we will confirm current rooms and arrange a visit."
+        "bodyBeforeWeChat": "Availability on this page is updated manually. Message us on WeChat",
+        "bodyBetween": ", or call or text",
+        "bodyAfterPhone": ", and we will confirm current rooms and arrange a visit."
       }
     }
+  },
+  "wechat": {
+    "label": "WeChat",
+    "cta": "Add us on WeChat",
+    "idLabel": "WeChat ID:",
+    "qrAlt": "WeChat QR code for 25 Kathrose Drive",
+    "qrPending": "WeChat QR code",
+    "scanHint": "Scan to add, or search the ID above."
   },
   "contact": {
     "eyebrow": "Inquiry",
     "h2": "Check availability or arrange a viewing",
-    "body": "Rooms are confirmed by conversation, not by instant booking. Tell us a little about the student and we will reply with current availability, pricing, and a time to visit.",
-    "phoneNote": "Call or text · English and 中文 ·",
-    "form": {
-      "fields": {
-        "student": "Student name",
-        "age": "Age or grade",
-        "school": "School (current or intended)",
-        "movein": "Desired move-in",
-        "room": "Preferred room",
-        "contact": "Contact name",
-        "reach": "Phone or email",
-        "needs": "Dietary or transportation needs",
-        "message": "Anything else"
-      },
-      "roomOptions": {
-        "none": "No preference",
-        "a": "Room A",
-        "b": "Room B",
-        "c": "Room C",
-        "d": "Room D"
-      },
-      "replyLanguage": { "label": "Reply language:", "dataLabel": "Reply language" },
-      "submit": "Send inquiry",
-      "privacyBody": "We use these details only to answer your inquiry."
-    },
-    "sent": {
-      "heading": "Your inquiry is ready to send",
-      "bodyBeforePhone": "Online submission is not connected yet. Send the details as a text message, or call",
-      "bodyAfterPhone": " — we reply within",
-      "bodyAfterResponseTime": ".",
-      "sendSms": "Send as a text message",
-      "edit": "Edit details"
-    }
+    "body": "Rooms are confirmed by conversation, not by instant booking. Add us on WeChat for the fastest reply, or call or text if you'd rather talk it through.",
+    "phoneNote": "Prefer to call or text? · English and 中文 ·"
   }
 }

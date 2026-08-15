@@ -13,6 +13,8 @@ export function Footer() {
             {SITE.address.street}, {SITE.address.locality}, {SITE.address.region}{' '}
             {SITE.address.postalCode}
             <br />
+            {t('wechat.label')}: <Placeholder>{t('placeholder.wechatId')}</Placeholder>
+            <br />
             <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
           </address>
         </div>

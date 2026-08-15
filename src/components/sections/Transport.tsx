@@ -37,7 +37,10 @@ export function Transport() {
             >
               {t('transport.openMaps')}
             </a>
-            <a className="btn btn--on-dark" href={`tel:${SITE.phoneTel}`}>
+            <a className="btn btn--on-dark" href="#contact">
+              {t('wechat.cta')}
+            </a>
+            <a className="btn btn--outline-on-dark" href={`tel:${SITE.phoneTel}`}>
               {t('transport.callAboutRoutes')}
             </a>
           </div>

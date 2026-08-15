@@ -5,11 +5,11 @@ export function MobileStickyBar() {
   const { t } = useTranslation()
   return (
     <div className="mobile-bar">
+      <a className="btn btn--dark" href="#contact">
+        {t('wechat.cta')}
+      </a>
       <a className="btn btn--outline" href={`tel:${SITE.phoneTel}`}>
         {t('nav.mobileCall')}
-      </a>
-      <a className="btn btn--dark" href="#contact">
-        {t('hero.ctaAvailability')}
       </a>
     </div>
   )

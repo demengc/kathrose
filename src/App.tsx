@@ -33,7 +33,7 @@ export default function App({ locale }: AppProps) {
         <Transport />
         <Gallery />
         <Faq />
-        <Contact locale={locale} />
+        <Contact />
       </main>
       <Footer />
       <MobileStickyBar />

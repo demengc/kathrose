@@ -53,6 +53,9 @@ export function Header({ locale }: HeaderProps) {
               </>
             )}
           </div>
+          <a className="btn-wechat" href="#contact">
+            {t('wechat.label')}
+          </a>
           <a className="btn-phone" href={`tel:${SITE.phoneTel}`}>
             {SITE.phoneDisplay}
           </a>

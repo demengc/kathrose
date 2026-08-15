@@ -24,9 +24,8 @@
     "accommodationTerms": "住宿条款",
     "privacyPolicy": "隐私政策",
     "date": "日期",
-    "privacyStatement": "隐私说明",
-    "responseTime": "回复时间",
-    "contactHours": "联系时间"
+    "contactHours": "联系时间",
+    "wechatId": "微信号"
   },
   "hero": {
     "imageAlt": "25 Kathrose Drive 的餐厅区域，落地门通往花园",
@@ -203,46 +202,24 @@
       "minStay": { "question": "最短入住多久？需要押金吗？", "note": "最短入住期、押金与付款方式" },
       "availability": {
         "question": "如何确认空房、如何安排看房？",
-        "bodyBeforePhone": "本页空房情况为人工更新。请致电或发短信至",
-        "bodyAfterPhone": "，或填写下方咨询表，我们会确认当前房间并安排看房。"
+        "bodyBeforeWeChat": "本页空房情况为人工更新。可通过微信联系我们",
+        "bodyBetween": "，或致电或发短信至",
+        "bodyAfterPhone": "，我们会确认当前房间并安排看房。"
       }
     }
+  },
+  "wechat": {
+    "label": "微信",
+    "cta": "加微信咨询",
+    "idLabel": "微信号：",
+    "qrAlt": "25 Kathrose Drive 微信二维码",
+    "qrPending": "微信二维码",
+    "scanHint": "扫码添加，或搜索上方微信号。"
   },
   "contact": {
     "eyebrow": "咨询",
     "h2": "咨询空房或预约看房",
-    "body": "房间需经沟通确认，不提供即时预订。请留下学生的基本情况，我们会回复目前的空房、价格与看房时间。",
-    "phoneNote": "可电话或短信 · 中文／English ·",
-    "form": {
-      "fields": {
-        "student": "学生姓名",
-        "age": "年龄或年级",
-        "school": "学校（在读或计划就读）",
-        "movein": "希望入住日期",
-        "room": "意向房间",
-        "contact": "联系人姓名",
-        "reach": "电话或邮箱",
-        "needs": "饮食或接送需求",
-        "message": "其他说明"
-      },
-      "roomOptions": {
-        "none": "没有特别偏好",
-        "a": "房间 A",
-        "b": "房间 B",
-        "c": "房间 C",
-        "d": "房间 D"
-      },
-      "replyLanguage": { "label": "回复语言：", "dataLabel": "回复语言" },
-      "submit": "发送咨询",
-      "privacyBody": "您提供的资料仅用于回复本次咨询。"
-    },
-    "sent": {
-      "heading": "咨询内容已准备好",
-      "bodyBeforePhone": "在线提交功能尚未接通。可将内容以短信发送，或致电",
-      "bodyAfterPhone": "，我们会在",
-      "bodyAfterResponseTime": " 内回复。",
-      "sendSms": "以短信发送",
-      "edit": "返回修改"
-    }
+    "body": "房间需经沟通确认，不提供即时预订。加微信咨询回复最快，若您更习惯通话，也可以直接来电或发短信。",
+    "phoneNote": "习惯电话或短信？· 中文／English ·"
   }
 }

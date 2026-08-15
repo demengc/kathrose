@@ -43,7 +43,9 @@ export function Faq() {
           <details>
             <summary>{t('faq.items.availability.question')}</summary>
             <p>
-              {t('faq.items.availability.bodyBeforePhone')}{' '}
+              {t('faq.items.availability.bodyBeforeWeChat')}{' '}
+              <Placeholder>{t('placeholder.wechatId')}</Placeholder>
+              {t('faq.items.availability.bodyBetween')}{' '}
               <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
               {t('faq.items.availability.bodyAfterPhone')}
             </p>
