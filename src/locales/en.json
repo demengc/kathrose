@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "25 Kathrose Drive — Student Residence, North York",
-    "description": "A supervised student residence at 25 Kathrose Drive, North York. Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
-    "ogTitle": "25 Kathrose Drive — Student Residence, North York",
-    "ogDescription": "Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
-    "jsonLdDescription": "Supervised student residence with furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes."
+    "title": "25 Kathrose Drive — Student Homestay in North York",
+    "description": "A student homestay on a quiet North York street. Furnished rooms, home-cooked meals, a live-in host, and rides to school on selected routes.",
+    "ogTitle": "25 Kathrose Drive — Student Homestay in North York",
+    "ogDescription": "Furnished rooms, home-cooked meals, a live-in host, and rides to school on selected routes.",
+    "jsonLdDescription": "A student homestay in North York with furnished rooms, home-cooked meals, a live-in host, and rides to school on selected routes."
   },
   "nav": {
     "skipLink": "Skip to content",
@@ -30,37 +30,37 @@
   },
   "hero": {
     "imageAlt": "Dining area at 25 Kathrose Drive with sliding doors opening to the garden",
-    "eyebrow": "Student residence · North York, Ontario",
-    "h1": "A comfortable student home in North York",
-    "lede": "Furnished rooms, prepared meals, an on-site resident host, and transportation along select school routes.",
+    "eyebrow": "Student homestay · North York, Ontario",
+    "h1": "A North York home where students are looked after",
+    "lede": "A furnished room of their own, home-cooked meals at the table, and an adult in the house who notices when something is off.",
     "ctaAvailability": "Check availability",
-    "ctaExplore": "Explore the residence",
-    "stripLabel": "What the residence includes",
+    "ctaExplore": "See the house",
+    "stripLabel": "What's included",
     "strip": {
       "furnished": {
         "title": "Furnished rooms",
-        "body": "Bed, storage, and study setup provided."
+        "body": "A bed, somewhere to put things, and a proper desk."
       },
       "meals": {
-        "title": "Prepared meals",
-        "body": "Cooked on site and included in the monthly price."
+        "title": "Home-cooked meals",
+        "body": "Cooked in the kitchen here, included in the monthly rate."
       },
       "host": {
-        "title": "Resident host on site",
-        "body": "An adult lives in the house day to day."
+        "title": "A live-in host",
+        "body": "An adult who lives here, not a manager who drops in."
       },
       "transport": {
-        "title": "Select-route transportation",
-        "body": "Pickup and drop-off on confirmed routes."
+        "title": "Rides to school",
+        "body": "Morning and afternoon, on selected routes."
       }
     }
   },
   "overview": {
-    "h2": "A supervised home, not a dormitory or a room rental",
+    "h2": "A home first, student housing second",
     "body": [
-      "This is a detached family home on a quiet North York street. Students have their own furnished room and share the kitchen, dining room, living areas, and garden with a small group of other residents.",
-      "A resident host lives in the house, prepares meals, keeps the shared spaces in order, and is available day to day. The house suits high-school students whose families want an adult present, and post-secondary students who want a settled, study-oriented place to live.",
-      "Residents are expected to keep shared spaces tidy, respect study and quiet hours, and follow the house rules agreed at move-in."
+      "It's a detached house on a quiet North York street, with a garden out back and a kitchen that gets used. Students have their own furnished room and share the kitchen, dining room, living room, and garden with a handful of others.",
+      "A host lives here full time: cooking, keeping the shared rooms in order, and around if something comes up. That suits high-school students whose parents want an adult in the house, and university students who want somewhere quiet and settled to work.",
+      "In return we ask the ordinary things: tidy up after yourself, keep the noise down in the evening, and stick to what everyone agreed at move-in."
     ],
     "imageAlts": {
       "livingEntry": "Front living room and entrance with natural light from a bay window",
@@ -69,28 +69,28 @@
     }
   },
   "included": {
-    "heading": "What is included",
+    "heading": "What's included",
     "items": {
       "host": {
-        "title": "Resident host",
-        "body": "An adult lives on site and manages day-to-day household routines."
+        "title": "A live-in host",
+        "body": "Cooks, keeps the house running, and is here every day."
       },
       "meals": {
-        "title": "Prepared meals",
-        "body": "Meals are cooked in the house.",
+        "title": "Home-cooked meals",
+        "body": "Cooked here, every day.",
         "note": "meals per day & schedule"
       },
       "rooms": {
         "title": "Furnished rooms",
-        "body": "Each room includes a bed, storage, and a study setup."
+        "body": "A bed, storage, and a desk in every room."
       },
       "transport": {
-        "title": "Select-route transportation",
-        "body": "Pickup and drop-off along confirmed routes only.",
+        "title": "Rides to school",
+        "body": "Morning and afternoon, on selected routes.",
         "note": "routes"
       },
       "shared": {
-        "title": "Shared living space",
+        "title": "Shared space",
         "body": "Living room, dining room, garden, patio, and balcony."
       },
       "utilities": {
@@ -101,10 +101,10 @@
   },
   "rooms": {
     "h2": "Rooms and monthly rates",
-    "intro": "Room details below are provisional and awaiting confirmation. Availability is updated manually — call or text to confirm before planning a move-in.",
+    "intro": "Each room is furnished and ready to move into. Rooms come and go through the year, so message us for what's free right now.",
     "updatedLabel": "Availability last updated:",
-    "note": "Every rate includes meals, utilities, and Wi-Fi unless noted otherwise on the room. Deposit, minimum stay, and payment terms are confirmed in writing before move-in.",
-    "statusContact": "Contact for status",
+    "note": "Rates include meals, utilities, and Wi-Fi unless the room says otherwise. Deposit, minimum stay, and payment terms are all put in writing before anyone moves in.",
+    "statusContact": "Ask us",
     "photoPending": "[PHOTOGRAPH PENDING]",
     "items": {
       "a": {
@@ -148,7 +148,7 @@
         "imageAlt": "Room with a dark wood sleigh bed, nightstand, and laminate floor",
         "cta": "Ask about Room D",
         "specs": {
-          "type": { "label": "Type", "value": "Room served by the renovated bathroom" },
+          "type": { "label": "Type", "value": "Room with the renovated bathroom" },
           "occupancy": { "label": "Occupancy" },
           "bathroom": { "label": "Bathroom" },
           "monthly": { "label": "Monthly", "note": "price" },
@@ -194,8 +194,8 @@
     }
   },
   "meals": {
-    "h2": "Meals are cooked in the house and eaten together",
-    "body": "Students eat at the dining table rather than in their rooms, which keeps the house sociable and the routine predictable. The kitchen is open to residents for drinks, snacks, and their own cooking within agreed hours.",
+    "h2": "Dinner is at the table, together",
+    "body": "Everyone eats at the table together, which is usually when you find out how someone's week is going. The kitchen is open the rest of the day for drinks, snacks, and anyone who wants to cook for themselves.",
     "imageAlts": {
       "kitchen": "Open kitchen with a stone island, gas range, and dining area beyond",
       "diningRoom": "Dining room with a round table for six beside garden-facing doors",
@@ -211,38 +211,38 @@
     }
   },
   "support": {
-    "heading": "What on-site support actually means",
+    "heading": "What the host does",
     "items": {
       "host": {
-        "title": "The resident host",
-        "body": "Lives in the house, cooks, keeps shared spaces in order, and is the first point of contact for residents.",
+        "title": "The host",
+        "body": "Lives here, cooks, keeps the shared rooms in order, and is the first person a student goes to.",
         "note": "confirmed scope of the role"
       },
       "quietHours": {
         "title": "Study and quiet hours",
-        "body": "Quiet hours keep evenings workable for everyone.",
+        "body": "Evenings stay quiet enough to get work done.",
         "note": "hours"
       },
       "visitors": {
-        "title": "Visitors and overnight",
+        "title": "Visitors and nights away",
         "note": "visitor policy, overnight and away-from-house arrangements"
       },
       "parentComm": {
-        "title": "Parent communication",
-        "body": "For students under 18, families can agree a regular check-in with the host.",
+        "title": "Staying in touch with parents",
+        "body": "For students under 18, parents can set up a regular check-in with the host.",
         "note": "frequency and channel"
       },
       "emergencies": { "title": "Emergencies", "note": "emergency contact and procedure" },
       "houseRules": {
         "title": "House rules",
-        "body": "Agreed and signed at move-in, covering shared spaces, guests, and quiet hours.",
+        "body": "Signed at move-in. Shared spaces, guests, quiet hours, nothing surprising.",
         "note": "link to current version"
       }
     }
   },
   "transport": {
-    "h2": "Transportation is available along select school routes",
-    "body": "Residence transportation runs on confirmed routes only, with limited capacity. It is not a service to every school in the area. Confirm your school before you commit to a move-in date.",
+    "h2": "Rides to school, on selected routes",
+    "body": "We run a set number of routes with a set number of seats, so this doesn't reach every school nearby. Check that yours is covered before you settle on a move-in date.",
     "addressLine1": "25 Kathrose Drive",
     "addressLine2": "North York, Ontario M3B 1G7",
     "openMaps": "Open in Maps",
@@ -259,8 +259,8 @@
   },
   "gallery": {
     "eyebrow": "Gallery",
-    "h2": "The house as it is today",
-    "intro": "Photographs of the actual property. Select any image to view it larger.",
+    "h2": "Have a look around",
+    "intro": "Every photo here is of this house. Open any of them to see it full size.",
     "lightboxLabel": "Property photographs",
     "lightbox": { "close": "Close", "prev": "Previous image", "next": "Next image" },
     "alts": {
@@ -285,13 +285,13 @@
     "heading": "Questions families ask",
     "items": {
       "who": {
-        "question": "Who can live at 25 Kathrose Drive?",
-        "body": "High-school students, and college and university students.",
+        "question": "Who lives here?",
+        "body": "High-school, college, and university students.",
         "note": "minimum age and eligibility"
       },
       "roomsPrivate": {
         "question": "Are rooms private or shared?",
-        "body": "Both arrangements exist in the house. See the Rooms section for each room's occupancy.",
+        "body": "Both. Each room's listing above says which it is.",
         "note": "confirm per room"
       },
       "priceIncludes": {
@@ -300,12 +300,12 @@
         "note": "laundry, transportation, and any excluded items"
       },
       "schools": {
-        "question": "Which schools receive transportation?",
-        "body": "Select routes only, with limited capacity.",
+        "question": "Which schools do you drive to?",
+        "body": "A set list of routes, with limited seats.",
         "note": "route list"
       },
       "dietary": {
-        "question": "Can dietary needs be accommodated?",
+        "question": "Can you handle dietary requirements?",
         "note": "what can and cannot be accommodated"
       },
       "parentStay": {
@@ -317,31 +317,31 @@
         "note": "minimum stay, deposit, payment terms"
       },
       "availability": {
-        "question": "How is availability confirmed, and how do we arrange a viewing?",
-        "bodyBeforeWeChat": "Availability on this page is updated manually. Message us on WeChat",
+        "question": "How do we check what's free and arrange a visit?",
+        "bodyBeforeWeChat": "Message us on WeChat at",
         "bodyBetween": ", or call or text",
-        "bodyAfterPhone": ", and we will confirm current rooms and arrange a visit."
+        "bodyAfterPhone": ". We'll tell you what's free and set up a time to come see it."
       }
     }
   },
   "wechat": {
     "label": "WeChat",
-    "cta": "Add us on WeChat",
+    "cta": "Message us on WeChat",
     "qrAlt": "WeChat QR code for 25 Kathrose Drive",
     "qrPending": "WeChat QR code",
-    "scanHint": "Scan to add, or search the ID above. Fastest reply."
+    "scanHint": "Scan the code or search the ID. This is usually the quickest way to reach us."
   },
   "phone": {
     "label": "Call or text",
-    "note": "English and 中文 ·"
+    "note": "We speak English and 中文 ·"
   },
   "email": {
     "label": "Email",
-    "note": "Best for detailed questions and anything you want in writing."
+    "note": "Best for longer questions, or anything you want in writing."
   },
   "contact": {
     "eyebrow": "Contact",
-    "h2": "Check availability or arrange a viewing",
-    "body": "Rooms are confirmed by conversation, not by instant booking. WeChat reaches us fastest; call, text, or email if you would rather talk it through or put it in writing."
+    "h2": "Come and see it",
+    "body": "Tell us a bit about the student and what you're looking for, and we'll tell you what's free and when you can come by. WeChat is usually quickest, but call, text, or email works just as well."
   }
 }
