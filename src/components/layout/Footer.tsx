@@ -16,6 +16,8 @@ export function Footer() {
             {t('wechat.label')}: <Placeholder>{t('placeholder.wechatId')}</Placeholder>
             <br />
             <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
+            <br />
+            <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
           </address>
         </div>
         <div className="footer-meta">

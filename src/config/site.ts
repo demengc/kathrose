@@ -2,6 +2,7 @@ export const SITE = {
   name: '25 Kathrose Drive',
   phoneDisplay: '(437) 533-8888',
   phoneTel: '+14375338888',
+  email: 'ddkkestate@gmail.com',
   wechatQrImage: null as string | null,
   address: {
     street: '25 Kathrose Drive',

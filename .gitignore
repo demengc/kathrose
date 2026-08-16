@@ -5,3 +5,7 @@ dist-ssr/
 *.local
 .pi-subagents/
 *.tsbuildinfo
+
+# Raw camera drops staged for the image pipeline. Only the cropped, renamed
+# results belong in src/assets/images/.
+new_images/

@@ -18,7 +18,7 @@ export function Contact() {
         </div>
 
         <div className="contact-card">
-          <div className="wechat-panel">
+          <div className="contact-method contact-method--primary">
             {SITE.wechatQrImage ? (
               <Picture
                 file={SITE.wechatQrImage}
@@ -32,21 +32,36 @@ export function Contact() {
               </div>
             )}
             <div>
-              <p className="wechat-id-label">{t('wechat.idLabel')}</p>
-              <p className="wechat-id">
+              <p className="contact-label">{t('wechat.label')}</p>
+              <p className="contact-value">
                 <Placeholder>{t('placeholder.wechatId')}</Placeholder>
               </p>
-              <p className="wechat-hint">{t('wechat.scanHint')}</p>
+              <p className="contact-note">{t('wechat.scanHint')}</p>
             </div>
           </div>
 
-          <div className="phone-secondary">
-            <p className="phone-note">
-              {t('contact.phoneNote')} <Placeholder>{t('placeholder.contactHours')}</Placeholder>
-            </p>
-            <a className="phone-link" href={`tel:${SITE.phoneTel}`}>
-              {SITE.phoneDisplay}
-            </a>
+          <div className="contact-pair">
+            <div className="contact-method">
+              <p className="contact-label">{t('phone.label')}</p>
+              <p className="contact-value">
+                <a className="contact-link" href={`tel:${SITE.phoneTel}`}>
+                  {SITE.phoneDisplay}
+                </a>
+              </p>
+              <p className="contact-note">
+                {t('phone.note')} <Placeholder>{t('placeholder.contactHours')}</Placeholder>
+              </p>
+            </div>
+
+            <div className="contact-method">
+              <p className="contact-label">{t('email.label')}</p>
+              <p className="contact-value contact-value--email">
+                <a className="contact-link" href={`mailto:${SITE.email}`}>
+                  {SITE.email}
+                </a>
+              </p>
+              <p className="contact-note">{t('email.note')}</p>
+            </div>
           </div>
         </div>
       </div>

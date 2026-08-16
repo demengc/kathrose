@@ -18,10 +18,10 @@ export function RoomCard({ room }: RoomCardProps) {
         <Picture
           file={room.image}
           alt={t(`${base}.imageAlt`)}
-          sizes="(min-width: 700px) 33vw, 100vw"
+          sizes="(min-width: 1240px) 296px, (min-width: 1101px) 25vw, (min-width: 901px) 33vw, (min-width: 521px) 50vw, 100vw"
         />
       ) : (
-        <div className="room-photo-pending">{t(`${base}.photoPending`)}</div>
+        <div className="room-photo-pending">{t('rooms.photoPending')}</div>
       )}
       <div className="room-body">
         <div className="room-head">
@@ -41,17 +41,6 @@ export function RoomCard({ room }: RoomCardProps) {
               )
             }
             const note = t(`${specBase}.note`, { defaultValue: '' })
-            if (spec.type === 'mixed') {
-              return (
-                <Fragment key={spec.key}>
-                  <dt>{label}</dt>
-                  <dd>
-                    {t(`${specBase}.value`)}{' '}
-                    <Placeholder kind={spec.kind}>{note || undefined}</Placeholder>
-                  </dd>
-                </Fragment>
-              )
-            }
             return (
               <Fragment key={spec.key}>
                 <dt>{label}</dt>

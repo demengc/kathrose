@@ -6,10 +6,10 @@ export function MobileStickyBar() {
   return (
     <div className="mobile-bar">
       <a className="btn btn--dark" href="#contact">
-        {t('wechat.cta')}
+        {t('nav.contactCta')}
       </a>
       <a className="btn btn--outline" href={`tel:${SITE.phoneTel}`}>
-        {t('nav.mobileCall')}
+        {t('phone.label')}
       </a>
     </div>
   )

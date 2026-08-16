@@ -1,10 +1,9 @@
 export type RoomSpecRow =
   | { type: 'text'; key: string }
   | { type: 'placeholder'; key: string; kind?: 'placeholder' | 'confirm' }
-  | { type: 'mixed'; key: string; kind?: 'placeholder' | 'confirm' }
 
 export interface RoomContent {
-  id: 'a' | 'b' | 'c' | 'd'
+  id: 'a' | 'b' | 'c' | 'd' | 'e' | 'f' | 'g'
   image: string | null
   specs: RoomSpecRow[]
 }
@@ -34,7 +33,7 @@ export const ROOMS: RoomContent[] = [
   },
   {
     id: 'c',
-    image: null,
+    image: 'bedroom-2.jpg',
     specs: [
       { type: 'text', key: 'type' },
       { type: 'placeholder', key: 'occupancy' },
@@ -45,11 +44,44 @@ export const ROOMS: RoomContent[] = [
   },
   {
     id: 'd',
-    image: 'bathroom.jpg',
+    image: 'bedroom-3.jpg',
     specs: [
       { type: 'text', key: 'type' },
       { type: 'placeholder', key: 'occupancy' },
-      { type: 'mixed', key: 'bathroom', kind: 'confirm' },
+      { type: 'placeholder', key: 'bathroom' },
+      { type: 'placeholder', key: 'monthly' },
+      { type: 'placeholder', key: 'available' },
+    ],
+  },
+  {
+    id: 'e',
+    image: 'bedroom-4.jpg',
+    specs: [
+      { type: 'text', key: 'type' },
+      { type: 'placeholder', key: 'occupancy' },
+      { type: 'placeholder', key: 'bathroom' },
+      { type: 'placeholder', key: 'monthly' },
+      { type: 'placeholder', key: 'available' },
+    ],
+  },
+  {
+    id: 'f',
+    image: 'bedroom-5.jpg',
+    specs: [
+      { type: 'text', key: 'type' },
+      { type: 'placeholder', key: 'occupancy' },
+      { type: 'placeholder', key: 'bathroom' },
+      { type: 'placeholder', key: 'monthly' },
+      { type: 'placeholder', key: 'available' },
+    ],
+  },
+  {
+    id: 'g',
+    image: 'bedroom-6.jpg',
+    specs: [
+      { type: 'text', key: 'type' },
+      { type: 'placeholder', key: 'occupancy' },
+      { type: 'placeholder', key: 'bathroom' },
       { type: 'placeholder', key: 'monthly' },
       { type: 'placeholder', key: 'available' },
     ],

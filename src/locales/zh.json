@@ -16,7 +16,8 @@
     "transport": "接送与位置",
     "gallery": "相册",
     "faq": "常见问题",
-    "mobileCall": "电话／短信"
+    "contact": "联系我们",
+    "contactCta": "联系我们"
   },
   "placeholder": {
     "umbrellaBrand": "品牌总称",
@@ -72,6 +73,7 @@
     "updatedLabel": "空房信息最后更新：",
     "note": "除房间另有注明外，各房月费均含餐食、水电与网络。押金、最短入住期与付款方式于入住前以书面确认。",
     "statusContact": "来电确认",
+    "photoPending": "[PHOTOGRAPH PENDING]",
     "items": {
       "a": {
         "name": "房间 A",
@@ -99,7 +101,7 @@
       },
       "c": {
         "name": "房间 C",
-        "photoPending": "[PHOTOGRAPH PENDING — 带步入式衣帽间的房间]",
+        "imageAlt": "房间，配 Queen 床、白色嵌入式书桌与地面高度的窗户",
         "cta": "咨询房间 C",
         "specs": {
           "type": { "label": "房型", "value": "大房间，配超大步入式衣帽间" },
@@ -111,12 +113,48 @@
       },
       "d": {
         "name": "房间 D",
-        "imageAlt": "翻新过的卫浴，配玻璃淋浴间、大理石瓷砖与窗户",
+        "imageAlt": "房间，配深色木质雪橇床、床头柜与复合木地板",
         "cta": "咨询房间 D",
         "specs": {
           "type": { "label": "房型", "value": "使用翻新卫浴的房间" },
           "occupancy": { "label": "入住形式" },
-          "bathroom": { "label": "卫浴", "value": "共用或独立" },
+          "bathroom": { "label": "卫浴" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "available": { "label": "可入住", "note": "日期" }
+        }
+      },
+      "e": {
+        "name": "房间 E",
+        "imageAlt": "房间，配双人床、书桌座椅与镜面衣柜门",
+        "cta": "咨询房间 E",
+        "specs": {
+          "type": { "label": "房型", "value": "独立房，配书桌与镜面衣柜" },
+          "occupancy": { "label": "入住形式" },
+          "bathroom": { "label": "卫浴" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "available": { "label": "可入住", "note": "日期" }
+        }
+      },
+      "f": {
+        "name": "房间 F",
+        "imageAlt": "明亮房间，配 Queen 床、五斗柜与朝向花园的大窗",
+        "cta": "咨询房间 F",
+        "specs": {
+          "type": { "label": "房型", "value": "明亮房间，配实木地板与花园景观" },
+          "occupancy": { "label": "入住形式" },
+          "bathroom": { "label": "卫浴" },
+          "monthly": { "label": "月费", "note": "价格" },
+          "available": { "label": "可入住", "note": "日期" }
+        }
+      },
+      "g": {
+        "name": "房间 G",
+        "imageAlt": "下层大房间，配 Queen 床与独立书桌学习区",
+        "cta": "咨询房间 G",
+        "specs": {
+          "type": { "label": "房型", "value": "大房间，配独立学习区" },
+          "occupancy": { "label": "入住形式" },
+          "bathroom": { "label": "卫浴" },
           "monthly": { "label": "月费", "note": "价格" },
           "available": { "label": "可入住", "note": "日期" }
         }
@@ -143,12 +181,28 @@
   "support": {
     "heading": "住家照顾具体包含什么",
     "items": {
-      "host": { "title": "住家照顾者", "body": "与学生同住，负责做饭、维持公共区域整洁，是住客日常的第一联系人。", "note": "确认职责范围" },
-      "quietHours": { "title": "学习与安静时段", "body": "晚间设有安静时段，方便大家学习休息。", "note": "时间" },
+      "host": {
+        "title": "住家照顾者",
+        "body": "与学生同住，负责做饭、维持公共区域整洁，是住客日常的第一联系人。",
+        "note": "确认职责范围"
+      },
+      "quietHours": {
+        "title": "学习与安静时段",
+        "body": "晚间设有安静时段，方便大家学习休息。",
+        "note": "时间"
+      },
       "visitors": { "title": "访客与外宿", "note": "访客规定与外宿安排" },
-      "parentComm": { "title": "与家长沟通", "body": "未满 18 岁的学生，家长可与照顾者约定固定沟通时间。", "note": "频率与方式" },
+      "parentComm": {
+        "title": "与家长沟通",
+        "body": "未满 18 岁的学生，家长可与照顾者约定固定沟通时间。",
+        "note": "频率与方式"
+      },
       "emergencies": { "title": "紧急情况", "note": "紧急联络与处理流程" },
-      "houseRules": { "title": "住所守则", "body": "入住时确认并签署，包含公共区域、访客与安静时段等安排。", "note": "现行版本" }
+      "houseRules": {
+        "title": "住所守则",
+        "body": "入住时确认并签署，包含公共区域、访客与安静时段等安排。",
+        "note": "现行版本"
+      }
     }
   },
   "transport": {
@@ -187,16 +241,34 @@
       "diningView": "餐厅区域，落地门通往花园",
       "primaryBedroom": "大房间，配两张床并可通往阳台",
       "bedroom": "房间，配 Queen 床、五斗柜与扶手椅",
-      "bathroom": "翻新卫浴，配玻璃淋浴间与大理石饰面"
+      "bathroom": "翻新卫浴，配玻璃淋浴间与大理石饰面",
+      "bathroom2": "第二间卫浴，配灰色大理石瓷砖步入式淋浴间",
+      "familyRoom": "下层家庭活动室，配沙发、木纹地板与外出门"
     }
   },
   "faq": {
     "heading": "家长常见问题",
     "items": {
-      "who": { "question": "哪些学生可以入住？", "body": "中学生以及大专院校学生。", "note": "最低年龄与条件" },
-      "roomsPrivate": { "question": "房间是独立还是合住？", "body": "两种安排都有，详见房间一节。", "note": "逐间确认" },
-      "priceIncludes": { "question": "月费包含哪些内容？", "body": "房间、餐食、水电与网络。", "note": "洗衣、接送及不含项目" },
-      "schools": { "question": "接送覆盖哪些学校？", "body": "仅限指定路线，名额有限。", "note": "路线清单" },
+      "who": {
+        "question": "哪些学生可以入住？",
+        "body": "中学生以及大专院校学生。",
+        "note": "最低年龄与条件"
+      },
+      "roomsPrivate": {
+        "question": "房间是独立还是合住？",
+        "body": "两种安排都有，详见房间一节。",
+        "note": "逐间确认"
+      },
+      "priceIncludes": {
+        "question": "月费包含哪些内容？",
+        "body": "房间、餐食、水电与网络。",
+        "note": "洗衣、接送及不含项目"
+      },
+      "schools": {
+        "question": "接送覆盖哪些学校？",
+        "body": "仅限指定路线，名额有限。",
+        "note": "路线清单"
+      },
       "dietary": { "question": "可以配合特殊饮食需求吗？", "note": "可配合与不可配合的范围" },
       "parentStay": { "question": "家长可以陪读同住吗？", "note": "该选项是否仍提供及具体条件" },
       "minStay": { "question": "最短入住多久？需要押金吗？", "note": "最短入住期、押金与付款方式" },
@@ -211,15 +283,21 @@
   "wechat": {
     "label": "微信",
     "cta": "加微信咨询",
-    "idLabel": "微信号：",
     "qrAlt": "25 Kathrose Drive 微信二维码",
     "qrPending": "微信二维码",
-    "scanHint": "扫码添加，或搜索上方微信号。"
+    "scanHint": "扫码添加，或搜索上方微信号，回复最快。"
+  },
+  "phone": {
+    "label": "电话／短信",
+    "note": "中文／English ·"
+  },
+  "email": {
+    "label": "电子邮件",
+    "note": "适合详细咨询，或需要留存文字记录的事项。"
   },
   "contact": {
-    "eyebrow": "咨询",
+    "eyebrow": "联系方式",
     "h2": "咨询空房或预约看房",
-    "body": "房间需经沟通确认，不提供即时预订。加微信咨询回复最快，若您更习惯通话，也可以直接来电或发短信。",
-    "phoneNote": "习惯电话或短信？· 中文／English ·"
+    "body": "房间需经沟通确认，不提供即时预订。微信回复最快；若您更习惯通话或希望留存文字记录，也可以来电、发短信或发邮件。"
   }
 }

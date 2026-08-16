@@ -16,7 +16,8 @@
     "transport": "Transportation",
     "gallery": "Gallery",
     "faq": "FAQ",
-    "mobileCall": "Call or text"
+    "contact": "Contact",
+    "contactCta": "Contact us"
   },
   "placeholder": {
     "umbrellaBrand": "umbrella brand",
@@ -36,10 +37,22 @@
     "ctaExplore": "Explore the residence",
     "stripLabel": "What the residence includes",
     "strip": {
-      "furnished": { "title": "Furnished rooms", "body": "Bed, storage, and study setup provided." },
-      "meals": { "title": "Prepared meals", "body": "Cooked on site and included in the monthly price." },
-      "host": { "title": "Resident host on site", "body": "An adult lives in the house day to day." },
-      "transport": { "title": "Select-route transportation", "body": "Pickup and drop-off on confirmed routes." }
+      "furnished": {
+        "title": "Furnished rooms",
+        "body": "Bed, storage, and study setup provided."
+      },
+      "meals": {
+        "title": "Prepared meals",
+        "body": "Cooked on site and included in the monthly price."
+      },
+      "host": {
+        "title": "Resident host on site",
+        "body": "An adult lives in the house day to day."
+      },
+      "transport": {
+        "title": "Select-route transportation",
+        "body": "Pickup and drop-off on confirmed routes."
+      }
     }
   },
   "overview": {
@@ -58,12 +71,32 @@
   "included": {
     "heading": "What is included",
     "items": {
-      "host": { "title": "Resident host", "body": "An adult lives on site and manages day-to-day household routines." },
-      "meals": { "title": "Prepared meals", "body": "Meals are cooked in the house.", "note": "meals per day & schedule" },
-      "rooms": { "title": "Furnished rooms", "body": "Each room includes a bed, storage, and a study setup." },
-      "transport": { "title": "Select-route transportation", "body": "Pickup and drop-off along confirmed routes only.", "note": "routes" },
-      "shared": { "title": "Shared living space", "body": "Living room, dining room, garden, patio, and balcony." },
-      "utilities": { "title": "Utilities and Wi-Fi", "note": "included utilities, Wi-Fi, laundry access" }
+      "host": {
+        "title": "Resident host",
+        "body": "An adult lives on site and manages day-to-day household routines."
+      },
+      "meals": {
+        "title": "Prepared meals",
+        "body": "Meals are cooked in the house.",
+        "note": "meals per day & schedule"
+      },
+      "rooms": {
+        "title": "Furnished rooms",
+        "body": "Each room includes a bed, storage, and a study setup."
+      },
+      "transport": {
+        "title": "Select-route transportation",
+        "body": "Pickup and drop-off along confirmed routes only.",
+        "note": "routes"
+      },
+      "shared": {
+        "title": "Shared living space",
+        "body": "Living room, dining room, garden, patio, and balcony."
+      },
+      "utilities": {
+        "title": "Utilities and Wi-Fi",
+        "note": "included utilities, Wi-Fi, laundry access"
+      }
     }
   },
   "rooms": {
@@ -72,6 +105,7 @@
     "updatedLabel": "Availability last updated:",
     "note": "Every rate includes meals, utilities, and Wi-Fi unless noted otherwise on the room. Deposit, minimum stay, and payment terms are confirmed in writing before move-in.",
     "statusContact": "Contact for status",
+    "photoPending": "[PHOTOGRAPH PENDING]",
     "items": {
       "a": {
         "name": "Room A",
@@ -99,7 +133,7 @@
       },
       "c": {
         "name": "Room C",
-        "photoPending": "[PHOTOGRAPH PENDING — suite with walk-in closet]",
+        "imageAlt": "Room with a queen bed, built-in white desk, and a garden-level window",
         "cta": "Ask about Room C",
         "specs": {
           "type": { "label": "Type", "value": "Large room with oversized walk-in closet" },
@@ -111,12 +145,48 @@
       },
       "d": {
         "name": "Room D",
-        "imageAlt": "Renovated bathroom with a glass shower, marble tile, and window",
+        "imageAlt": "Room with a dark wood sleigh bed, nightstand, and laminate floor",
         "cta": "Ask about Room D",
         "specs": {
           "type": { "label": "Type", "value": "Room served by the renovated bathroom" },
           "occupancy": { "label": "Occupancy" },
-          "bathroom": { "label": "Bathroom", "value": "Shared or private" },
+          "bathroom": { "label": "Bathroom" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "available": { "label": "Available", "note": "date" }
+        }
+      },
+      "e": {
+        "name": "Room E",
+        "imageAlt": "Room with a double bed, desk and chair, and a mirrored closet door",
+        "cta": "Ask about Room E",
+        "specs": {
+          "type": { "label": "Type", "value": "Private room with a desk and mirrored closet" },
+          "occupancy": { "label": "Occupancy" },
+          "bathroom": { "label": "Bathroom" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "available": { "label": "Available", "note": "date" }
+        }
+      },
+      "f": {
+        "name": "Room F",
+        "imageAlt": "Bright room with a queen bed, dressers, and a large window over the garden",
+        "cta": "Ask about Room F",
+        "specs": {
+          "type": { "label": "Type", "value": "Bright room with hardwood floor and garden view" },
+          "occupancy": { "label": "Occupancy" },
+          "bathroom": { "label": "Bathroom" },
+          "monthly": { "label": "Monthly", "note": "price" },
+          "available": { "label": "Available", "note": "date" }
+        }
+      },
+      "g": {
+        "name": "Room G",
+        "imageAlt": "Large lower-level room with a queen bed and a separate desk and study area",
+        "cta": "Ask about Room G",
+        "specs": {
+          "type": { "label": "Type", "value": "Large room with a separate study area" },
+          "occupancy": { "label": "Occupancy" },
+          "bathroom": { "label": "Bathroom" },
           "monthly": { "label": "Monthly", "note": "price" },
           "available": { "label": "Available", "note": "date" }
         }
@@ -143,12 +213,31 @@
   "support": {
     "heading": "What on-site support actually means",
     "items": {
-      "host": { "title": "The resident host", "body": "Lives in the house, cooks, keeps shared spaces in order, and is the first point of contact for residents.", "note": "confirmed scope of the role" },
-      "quietHours": { "title": "Study and quiet hours", "body": "Quiet hours keep evenings workable for everyone.", "note": "hours" },
-      "visitors": { "title": "Visitors and overnight", "note": "visitor policy, overnight and away-from-house arrangements" },
-      "parentComm": { "title": "Parent communication", "body": "For students under 18, families can agree a regular check-in with the host.", "note": "frequency and channel" },
+      "host": {
+        "title": "The resident host",
+        "body": "Lives in the house, cooks, keeps shared spaces in order, and is the first point of contact for residents.",
+        "note": "confirmed scope of the role"
+      },
+      "quietHours": {
+        "title": "Study and quiet hours",
+        "body": "Quiet hours keep evenings workable for everyone.",
+        "note": "hours"
+      },
+      "visitors": {
+        "title": "Visitors and overnight",
+        "note": "visitor policy, overnight and away-from-house arrangements"
+      },
+      "parentComm": {
+        "title": "Parent communication",
+        "body": "For students under 18, families can agree a regular check-in with the host.",
+        "note": "frequency and channel"
+      },
       "emergencies": { "title": "Emergencies", "note": "emergency contact and procedure" },
-      "houseRules": { "title": "House rules", "body": "Agreed and signed at move-in, covering shared spaces, guests, and quiet hours.", "note": "link to current version" }
+      "houseRules": {
+        "title": "House rules",
+        "body": "Agreed and signed at move-in, covering shared spaces, guests, and quiet hours.",
+        "note": "link to current version"
+      }
     }
   },
   "transport": {
@@ -187,19 +276,46 @@
       "diningView": "Dining area with sliding doors to the garden",
       "primaryBedroom": "Large bedroom with two beds and balcony access",
       "bedroom": "Bedroom with queen bed, dresser, and armchair",
-      "bathroom": "Renovated bathroom with glass shower and marble finishes"
+      "bathroom": "Renovated bathroom with glass shower and marble finishes",
+      "bathroom2": "Second bathroom with a walk-in shower in grey marble tile",
+      "familyRoom": "Lower-level family room with a sofa, plank floor, and walk-out door"
     }
   },
   "faq": {
     "heading": "Questions families ask",
     "items": {
-      "who": { "question": "Who can live at 25 Kathrose Drive?", "body": "High-school students, and college and university students.", "note": "minimum age and eligibility" },
-      "roomsPrivate": { "question": "Are rooms private or shared?", "body": "Both arrangements exist in the house. See the Rooms section for each room's occupancy.", "note": "confirm per room" },
-      "priceIncludes": { "question": "What does the monthly price include?", "body": "Room, meals, utilities, and Wi-Fi.", "note": "laundry, transportation, and any excluded items" },
-      "schools": { "question": "Which schools receive transportation?", "body": "Select routes only, with limited capacity.", "note": "route list" },
-      "dietary": { "question": "Can dietary needs be accommodated?", "note": "what can and cannot be accommodated" },
-      "parentStay": { "question": "Can a parent stay with a student?", "note": "confirm whether this option is current, and on what terms" },
-      "minStay": { "question": "What is the minimum stay, and is a deposit required?", "note": "minimum stay, deposit, payment terms" },
+      "who": {
+        "question": "Who can live at 25 Kathrose Drive?",
+        "body": "High-school students, and college and university students.",
+        "note": "minimum age and eligibility"
+      },
+      "roomsPrivate": {
+        "question": "Are rooms private or shared?",
+        "body": "Both arrangements exist in the house. See the Rooms section for each room's occupancy.",
+        "note": "confirm per room"
+      },
+      "priceIncludes": {
+        "question": "What does the monthly price include?",
+        "body": "Room, meals, utilities, and Wi-Fi.",
+        "note": "laundry, transportation, and any excluded items"
+      },
+      "schools": {
+        "question": "Which schools receive transportation?",
+        "body": "Select routes only, with limited capacity.",
+        "note": "route list"
+      },
+      "dietary": {
+        "question": "Can dietary needs be accommodated?",
+        "note": "what can and cannot be accommodated"
+      },
+      "parentStay": {
+        "question": "Can a parent stay with a student?",
+        "note": "confirm whether this option is current, and on what terms"
+      },
+      "minStay": {
+        "question": "What is the minimum stay, and is a deposit required?",
+        "note": "minimum stay, deposit, payment terms"
+      },
       "availability": {
         "question": "How is availability confirmed, and how do we arrange a viewing?",
         "bodyBeforeWeChat": "Availability on this page is updated manually. Message us on WeChat",
@@ -211,15 +327,21 @@
   "wechat": {
     "label": "WeChat",
     "cta": "Add us on WeChat",
-    "idLabel": "WeChat ID:",
     "qrAlt": "WeChat QR code for 25 Kathrose Drive",
     "qrPending": "WeChat QR code",
-    "scanHint": "Scan to add, or search the ID above."
+    "scanHint": "Scan to add, or search the ID above. Fastest reply."
+  },
+  "phone": {
+    "label": "Call or text",
+    "note": "English and 中文 ·"
+  },
+  "email": {
+    "label": "Email",
+    "note": "Best for detailed questions and anything you want in writing."
   },
   "contact": {
-    "eyebrow": "Inquiry",
+    "eyebrow": "Contact",
     "h2": "Check availability or arrange a viewing",
-    "body": "Rooms are confirmed by conversation, not by instant booking. Add us on WeChat for the fastest reply, or call or text if you'd rather talk it through.",
-    "phoneNote": "Prefer to call or text? · English and 中文 ·"
+    "body": "Rooms are confirmed by conversation, not by instant booking. WeChat reaches us fastest; call, text, or email if you would rather talk it through or put it in writing."
   }
 }
